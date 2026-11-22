@@ -1,11 +1,27 @@
+from asyncio import gather
 from collections import Counter
 from functools import cache
 
+from domain.models.schedule import MealCategory, Weekday
 from nlp.artifacts import load_review_index
-from nlp.corpus import place_analyses, place_metadata, place_names
+from nlp.corpus import (
+    document_texts,
+    fetch_eating_conditions,
+    place_metadata,
+    place_names,
+)
 from recommendation import candidate_retriever
+from recommendation.dietary import dietary_suitability
+from recommendation.opening_hours import is_open
 from recommendation.ranking_service import fuse, prioritize, rerank
-from recommendation.relevance_scorer import RRF_K, aggregate
+from recommendation.relevance_scorer import RRF_K, place_rankings
+
+DEFAULT_PRIORITIES = {
+    "dietary_suitability": 1,
+    "distance": 1,
+    "rating": 1,
+    "meal_time": 1,
+}
 
 
 @cache
@@ -20,36 +36,47 @@ async def recommend(
     rrf_k: int = RRF_K,
     priorities: dict[str, int] | None = None,
     location: dict | None = None,
+    eating_conditions: list[str] | None = None,
+    preferences_text: str | None = None,
+    meal_categories: list[MealCategory] | None = None,
+    day_of_week: Weekday | None = None,
+    time: str | None = None,
 ) -> list[dict]:
-    """Estabelecimentos para a consulta, com as evidências de cada mecanismo."""
+    """Estabelecimentos para a consulta, com as evidências de cada etapa."""
     encoded = candidate_retriever.encode_query(query)
-    results = {
-        mechanism: {
-            **result,
-            "places": aggregate(result["documents"], rrf_k),
-        }
-        for mechanism, result in candidate_retriever.retrieve_all(encoded).items()
-    }
+    retrievals = candidate_retriever.retrieve_all(encoded)
+    rankings = place_rankings(retrievals)
+    candidates = fuse(rankings, rrf_k)
 
-    candidates = fuse(results, rrf_k)
     place_ids = [candidate["place_id"] for candidate in candidates]
+    review_ids = [document["doc_id"] for document in retrievals["review"]["documents"]]
+    names, metadata, conditions, texts = await gather(
+        place_names(place_ids),
+        place_metadata(place_ids),
+        fetch_eating_conditions(eating_conditions or []),
+        document_texts(place_ids, review_ids),
+    )
+    dietary = dietary_suitability(texts, conditions, preferences_text)
 
-    names = await place_names(place_ids)
-    analyses = await place_analyses(place_ids)
-    metadata = await place_metadata(place_ids)
+    open_candidates = [
+        candidate
+        for candidate in candidates
+        if is_open(
+            metadata.get(candidate["place_id"], {}).get("opening_hours"),
+            day_of_week,
+            time,
+        )
+        is not False
+    ]
 
-    ranked = rerank(candidates, analyses, names)
+    ranked = rerank(open_candidates, names)
     ranked = prioritize(
         ranked,
-        priorities
-        or {
-            "dietary_suitability": 1,
-            "distance": 1,
-            "rating": 1,
-            "meal_time": 1,
-        },
+        priorities or DEFAULT_PRIORITIES,
         metadata,
-        analyses,
+        dietary,
+        meal_categories,
+        time,
         location,
     )
     reviews_indexed = _reviews_indexed()

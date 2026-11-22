@@ -1,3 +1,4 @@
+from collections import defaultdict
 from typing import Any
 
 from core.db.mongo import db
@@ -77,21 +78,62 @@ async def place_metadata(place_ids: list[str]) -> dict[str, dict]:
             "rating": 1,
             "coordinates": 1,
             "meal_categories": 1,
+            "opening_hours": 1,
         },
     )
     return {place["id"]: place for place in await cursor.to_list(None)}
 
 
-async def place_analyses(place_ids: list[str]) -> dict[str, dict]:
-    """Scores consolidados por estabelecimento — o que o ranking consome."""
-    if not place_ids:
+async def fetch_eating_conditions(
+    condition_ids: list[str],
+) -> dict[str, list[str]]:
+    """Termos relacionados às condições alimentares do usuário."""
+    if not condition_ids:
         return {}
 
-    cursor = db.place_analyses.find(
-        {"place_id": {"$in": place_ids}},
-        {"_id": 0, "place_id": 1, "scores": 1},
+    cursor = db.eating_conditions.find(
+        {"id": {"$in": condition_ids}},
+        {"_id": 0, "id": 1, "related_terms": 1},
     )
     return {
-        document["place_id"]: document.get("scores") or {}
-        for document in await cursor.to_list(None)
+        condition["id"]: condition.get("related_terms") or []
+        for condition in await cursor.to_list(None)
+    }
+
+
+async def document_texts(
+    place_ids: list[str],
+    review_ids: list[str],
+) -> dict[str, str]:
+    """Texto dos documentos recuperados, agrupado por estabelecimento.
+
+    Descrições vêm do próprio lugar; reviews vêm apenas dos documentos que
+    entraram no ranking. É a base do cálculo de adequação alimentar em runtime.
+    """
+    texts: dict[str, list[str]] = defaultdict(list)
+
+    if place_ids:
+        cursor = db.places.find(
+            {"id": {"$in": place_ids}},
+            {"_id": 0, "id": 1, **{field: 1 for field in DESCRIPTION_FIELDS}},
+        )
+        for place in await cursor.to_list(None):
+            text = description_text(place)
+            if text:
+                texts[place["id"]].append(text)
+
+    if review_ids:
+        cursor = db.reviews.find(
+            {"id": {"$in": review_ids}},
+            {"_id": 0, "place_id": 1, "text_raw": 1},
+        )
+        for review in await cursor.to_list(None):
+            text = review.get("text_raw")
+            if text:
+                texts[review["place_id"]].append(text)
+
+    return {
+        place_id: " ".join(parts)
+        for place_id, parts in texts.items()
+        if parts
     }

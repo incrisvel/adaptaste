@@ -7,12 +7,20 @@ from recommendation import candidate_retriever, engine
 
 def fake_retrieve_all(encoded):
     return {
-        "review_bert": {
-            "mechanism": "review_bert",
+        "description": {
+            "corpus": "description",
             "documents": [
-                {"doc_id": "r1", "place_id": "p1", "position": 1, "score": 0.9},
-                {"doc_id": "r2", "place_id": "p2", "position": 2, "score": 0.8},
-                {"doc_id": "r3", "place_id": "p1", "position": 3, "score": 0.7},
+                {"doc_id": "p1", "place_id": "p1", "position": 1, "score": 0.9},
+            ],
+            "place_ids_available": {"p1", "p2", "p3"},
+            "skipped": None,
+        },
+        "review": {
+            "corpus": "review",
+            "documents": [
+                {"doc_id": "r1", "place_id": "p1", "position": 1, "score": 0.8},
+                {"doc_id": "r2", "place_id": "p2", "position": 2, "score": 0.7},
+                {"doc_id": "r3", "place_id": "p1", "position": 3, "score": 0.6},
             ],
             "place_ids_available": {"p1", "p2", "p3"},
             "skipped": None,
@@ -28,8 +36,11 @@ def prepare(monkeypatch):
     )
     monkeypatch.setattr(candidate_retriever, "retrieve_all", fake_retrieve_all)
     monkeypatch.setattr(engine, "place_names", lambda ids: _async({"p1": "A"}))
-    monkeypatch.setattr(engine, "place_analyses", lambda ids: _async({}))
     monkeypatch.setattr(engine, "place_metadata", lambda ids: _async({}))
+    monkeypatch.setattr(engine, "document_texts", lambda places, reviews: _async({}))
+    monkeypatch.setattr(
+        engine, "fetch_eating_conditions", lambda ids: _async({})
+    )
     monkeypatch.setattr(engine, "_reviews_indexed", lambda: Counter({"p1": 1, "p2": 2}))
 
 
@@ -61,19 +72,84 @@ def test_recommend_traz_as_evidencias(monkeypatch):
 
     assert result[0]["name"] == "A"
     assert result[0]["reviews_indexed"] == 1
-    assert result[0]["components"]["relevance"] == 1.0
-    assert set(result[0]["mechanisms"]) == {"review_bert"}
+    assert result[0]["criteria"]["relevance"] == 1.0
+    assert set(result[0]["mechanisms"]) == {"description", "review"}
 
 
-def test_get_recommendations_encaminha_prioridades_e_localizacao(monkeypatch):
+def test_recommend_descarta_estabelecimento_fechado(monkeypatch):
+    prepare(monkeypatch)
+
+    async def metadata(ids):
+        return {
+            "p1": {
+                "opening_hours": {"monday": ["18:00", "23:00"]},
+            }
+        }
+
+    monkeypatch.setattr(engine, "place_metadata", metadata)
+
+    result = asyncio.run(
+        engine.recommend("q", k=10, day_of_week="monday", time="12:00")
+    )
+
+    assert [candidate["place_id"] for candidate in result] == ["p2"]
+
+
+def test_recommend_usa_dietary_runtime(monkeypatch):
+    prepare(monkeypatch)
+
+    async def texts(places, reviews):
+        return {"p1": "opções veganas e sem glúten", "p2": "churrascaria"}
+
+    async def conditions(ids):
+        return {"vegan": ["vegano", "vegana"], "celiac": ["sem glúten"]}
+
+    monkeypatch.setattr(engine, "document_texts", texts)
+    monkeypatch.setattr(engine, "fetch_eating_conditions", conditions)
+
+    result = asyncio.run(
+        engine.recommend(
+            "q",
+            k=10,
+            eating_conditions=["vegan", "celiac"],
+            priorities={
+                "dietary_suitability": 5,
+                "distance": 1,
+                "rating": 1,
+                "meal_time": 1,
+            },
+        )
+    )
+
+    assert result[0]["place_id"] == "p1"
+    assert result[0]["criteria"]["dietary_suitability"] == 1.0
+    assert result[1]["criteria"]["dietary_suitability"] == 0.0
+
+
+def test_get_recommendations_encaminha_prioridades_localizacao_e_perfil(monkeypatch):
     captured = {}
 
-    async def fake_recommend(query, k, priorities=None, location=None):
+    async def fake_recommend(
+        query,
+        k,
+        priorities=None,
+        location=None,
+        eating_conditions=None,
+        preferences_text=None,
+        meal_categories=None,
+        day_of_week=None,
+        time=None,
+    ):
         captured.update(
             query=query,
             k=k,
             priorities=priorities,
             location=location,
+            eating_conditions=eating_conditions,
+            preferences_text=preferences_text,
+            meal_categories=meal_categories,
+            day_of_week=day_of_week,
+            time=time,
         )
         return []
 
@@ -89,6 +165,9 @@ def test_get_recommendations_encaminha_prioridades_e_localizacao(monkeypatch):
             meal_time=1,
             latitude=-26.9,
             longitude=-49.0,
+            eating_conditions="vegan,celiac",
+            day_of_week="wednesday",
+            time="12:30",
         )
     )
 
@@ -102,4 +181,9 @@ def test_get_recommendations_encaminha_prioridades_e_localizacao(monkeypatch):
             "meal_time": 1,
         },
         "location": {"latitude": -26.9, "longitude": -49.0},
+        "eating_conditions": ["vegan", "celiac"],
+        "preferences_text": None,
+        "meal_categories": None,
+        "day_of_week": "wednesday",
+        "time": "12:30",
     }

@@ -1,3 +1,4 @@
+import numpy as np
 import pytest
 
 from recommendation.candidate_retriever import (
@@ -5,6 +6,7 @@ from recommendation.candidate_retriever import (
     check_alignment,
     documents,
     encode_query,
+    fuse_representations,
 )
 
 REVIEW_INDEX = [
@@ -60,3 +62,36 @@ def test_check_alignment_aceita_contagens_iguais():
 def test_check_alignment_falha_com_artefatos_de_geracoes_diferentes():
     with pytest.raises(ValueError, match="desalinhados"):
         check_alignment("descrições", [{"place_id": "p1"}], 2)
+
+
+def test_fuse_representations_normaliza_e_soma_scores():
+    rankings = {
+        "bert": (np.array([0, 1]), np.array([0.9, 0.1])),
+        "tfidf": (np.array([1, 0]), np.array([0.8, 0.2])),
+    }
+
+    order, scores = fuse_representations(rankings)
+
+    assert order.tolist() == [0, 1]
+    assert scores.tolist() == pytest.approx([0.5, 0.5])
+
+
+def test_fuse_representations_descarta_documento_sem_evidencia():
+    rankings = {
+        "bert": (np.array([0, 1]), np.array([0.9, 0.0])),
+        "tfidf": (np.array([0]), np.array([0.8])),
+    }
+
+    order, scores = fuse_representations(rankings)
+
+    assert order.tolist() == [0]
+    assert scores.tolist() == pytest.approx([1.0])
+
+
+def test_fuse_representations_preserva_unico_documento_positivo():
+    rankings = {"bert": (np.array([0]), np.array([0.42]))}
+
+    order, scores = fuse_representations(rankings)
+
+    assert order.tolist() == [0]
+    assert scores.tolist() == pytest.approx([1.0])

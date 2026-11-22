@@ -1,9 +1,27 @@
 import pytest
 
-from recommendation.relevance_scorer import RRF_K, aggregate
+from recommendation.relevance_scorer import (
+    description_place_ranking,
+    place_rankings,
+    review_place_ranking,
+)
 
 
-def test_aggregate_soma_reciprocos_das_tres_melhores():
+def test_description_place_ranking_usa_um_documento_por_estabelecimento():
+    documents = [
+        {"place_id": "p1", "position": 1, "score": 0.9},
+        {"place_id": "p2", "position": 2, "score": 0.7},
+    ]
+
+    places = description_place_ranking(documents)
+
+    assert [place["place_id"] for place in places] == ["p1", "p2"]
+    assert [place["position"] for place in places] == [1, 2]
+    assert places[0]["score"] == pytest.approx(0.9)
+    assert places[0]["documents"][0]["place_id"] == "p1"
+
+
+def test_review_place_ranking_soma_as_tres_melhores_reviews():
     documents = [
         {"place_id": "p1", "position": 1, "score": 0.9},
         {"place_id": "p2", "position": 2, "score": 0.8},
@@ -11,47 +29,40 @@ def test_aggregate_soma_reciprocos_das_tres_melhores():
         {"place_id": "p2", "position": 4, "score": 0.6},
     ]
 
-    places = aggregate(documents)
+    places = review_place_ranking(documents)
 
     assert [place["place_id"] for place in places] == ["p2", "p1"]
-    assert places[0]["score"] == pytest.approx(
-        1 / (RRF_K + 2) + 1 / (RRF_K + 3) + 1 / (RRF_K + 4)
-    )
-    assert places[1]["score"] == pytest.approx(1 / (RRF_K + 1))
+    assert places[0]["score"] == pytest.approx(0.8 + 0.7 + 0.6)
+    assert places[1]["score"] == pytest.approx(0.9)
 
 
-def test_aggregate_ignora_o_quarto_documento_do_mesmo_estabelecimento():
+def test_review_place_ranking_ignora_a_quarta_review():
     documents = [
-        {"place_id": "p1", "position": position, "score": 0.0}
-        for position in (1, 2, 3, 4, 5)
+        {"place_id": "p1", "position": position, "score": 0.5}
+        for position in (1, 2, 3, 4)
     ]
 
-    places = aggregate(documents)
+    places = review_place_ranking(documents)
 
-    assert len(places) == 1
-    assert places[0]["score"] == pytest.approx(
-        1 / (RRF_K + 1) + 1 / (RRF_K + 2) + 1 / (RRF_K + 3)
-    )
+    assert places[0]["score"] == pytest.approx(1.5)
     assert len(places[0]["documents"]) == 3
 
 
-def test_aggregate_numera_posicoes_sem_repetir_estabelecimento():
-    documents = [
-        {"place_id": "p1", "position": 1, "score": 0.9},
-        {"place_id": "p1", "position": 2, "score": 0.8},
-        {"place_id": "p2", "position": 3, "score": 0.7},
-    ]
+def test_place_rankings_separa_descricao_e_review():
+    retrievals = {
+        "description": {
+            "documents": [{"place_id": "p1", "position": 1, "score": 0.9}],
+            "place_ids_available": {"p1"},
+            "skipped": None,
+        },
+        "review": {
+            "documents": [{"place_id": "p1", "position": 1, "score": 0.8}],
+            "place_ids_available": {"p1"},
+            "skipped": None,
+        },
+    }
 
-    places = aggregate(documents)
+    rankings = place_rankings(retrievals)
 
-    assert len({place["place_id"] for place in places}) == 2
-    assert [place["position"] for place in places] == [1, 2]
-
-
-def test_aggregate_ordena_por_posicao_do_documento_nao_por_score():
-    documents = [
-        {"place_id": "p1", "position": 5, "score": 0.99},
-        {"place_id": "p2", "position": 1, "score": 0.10},
-    ]
-
-    assert aggregate(documents)[0]["place_id"] == "p2"
+    assert rankings["description"]["places"][0]["score"] == pytest.approx(0.9)
+    assert rankings["review"]["places"][0]["score"] == pytest.approx(0.8)

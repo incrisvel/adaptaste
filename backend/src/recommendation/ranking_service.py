@@ -1,22 +1,13 @@
 from math import asin, cos, radians, sin, sqrt
 
+from domain.models.schedule import MealCategory
+from recommendation.meal_time import meal_time_score, parse_hour
 from recommendation.relevance_scorer import RRF_K
 
-MECHANISM_WEIGHTS = {
-    "description_bert": 1.0,
-    "description_tfidf": 1.0,
-    "review_bert": 1.0,
-    "review_tfidf": 1.0,
+CORPUS_WEIGHTS = {
+    "description": 1.0,
+    "review": 1.0,
 }
-
-RELEVANCE_WEIGHT = 0.80
-ANALYSIS_WEIGHTS = {"dietary": 0.07, "aspect": 0.07, "quality": 0.06}
-PRIORITY_CRITERIA = (
-    "dietary_suitability",
-    "distance",
-    "rating",
-    "meal_time",
-)
 
 
 def fuse(
@@ -24,13 +15,13 @@ def fuse(
     k: int = RRF_K,
     weights: dict[str, float] | None = None,
 ) -> list[dict]:
-    """RRF sobre os rankings de estabelecimentos, normalizado por cobertura de dados.
+    """RRF sobre os dois rankings finais de estabelecimentos.
 
-    O denominador inclui todo mecanismo para o qual o estabelecimento tem dado, mesmo
-    quando ele não aparece no ranking: ter avaliações e nenhuma relevante é evidência
-    contrária, diferente de não ter descrição cadastrada.
+    O denominador inclui todo corpus para o qual o estabelecimento tem dado,
+    mesmo quando ele não aparece no ranking: ter avaliações e nenhuma relevante
+    é evidência contrária, diferente de não ter descrição cadastrada.
     """
-    weights = weights or MECHANISM_WEIGHTS
+    weights = weights or CORPUS_WEIGHTS
     places: dict[str, dict] = {}
 
     def entry_for(place_id: str) -> dict:
@@ -39,11 +30,11 @@ def fuse(
             {"place_id": place_id, "score": 0.0, "coverage": 0.0, "mechanisms": {}},
         )
 
-    for mechanism, result in results.items():
+    for corpus, result in results.items():
         if result.get("skipped"):
             continue
 
-        weight = weights[mechanism]
+        weight = weights[corpus]
 
         for place_id in result["place_ids_available"]:
             entry_for(place_id)["coverage"] += weight
@@ -51,7 +42,7 @@ def fuse(
         for place in result["places"]:
             entry = entry_for(place["place_id"])
             entry["score"] += weight / (k + place["position"])
-            entry["mechanisms"][mechanism] = place
+            entry["mechanisms"][corpus] = place
 
     ranked = []
 
@@ -60,7 +51,8 @@ def fuse(
             # tinha dado, mas nenhum documento relevante: não é candidato a recomendação
             continue
 
-        place["score"] = place["score"] / place["coverage"] if place["coverage"] else 0.0
+        coverage = place["coverage"]
+        place["score"] = place["score"] / coverage if coverage else 0.0
         ranked.append(place)
 
     ranked.sort(key=lambda place: place["score"], reverse=True)
@@ -73,34 +65,18 @@ def fuse(
 
 def rerank(
     candidates: list[dict],
-    analyses: dict[str, dict],
     names: dict[str, str],
-    relevance_weight: float = RELEVANCE_WEIGHT,
 ) -> list[dict]:
-    """Combina a relevância normalizada com as análises consolidadas por estabelecimento.
-
-    Componente sem registro sai do numerador e do denominador: sem nenhuma análise o
-    resultado é a relevância pura.
-    """
-    weights = {"relevance": relevance_weight, **ANALYSIS_WEIGHTS}
+    """Normaliza a relevância da fusão e anexa o nome do estabelecimento."""
     top = max((candidate["score"] for candidate in candidates), default=0.0) or 1.0
-    ranked = []
-
-    for candidate in candidates:
-        scores = analyses.get(candidate["place_id"]) or {}
-        components = {"relevance": candidate["score"] / top}
-        components.update({name: scores.get(name) for name in ANALYSIS_WEIGHTS})
-
-        available = [name for name in weights if components[name] is not None]
-        total = sum(weights[name] for name in available)
-        score = sum(weights[name] * components[name] for name in available) / total
-
-        ranked.append({
+    ranked = [
+        {
             **candidate,
             "name": names.get(candidate["place_id"]),
-            "score": score,
-            "components": components,
-        })
+            "score": candidate["score"] / top,
+        }
+        for candidate in candidates
+    ]
 
     ranked.sort(key=lambda candidate: candidate["score"], reverse=True)
 
@@ -135,12 +111,33 @@ def _distance_km(first: tuple[float, float], second: tuple[float, float]) -> flo
     return 6371 * 2 * asin(sqrt(value))
 
 
+def _distance_criterion(
+    place_id: str,
+    distances: dict[str, float],
+    max_distance: float,
+) -> float | None:
+    if place_id not in distances:
+        return None
+    if not max_distance:
+        return 1.0
+    return 1 - distances[place_id] / max_distance
+
+
+def _rating_criterion(place: dict) -> float | None:
+    rating = place.get("rating")
+    if rating is None:
+        return None
+    return min(max(float(rating) / 5, 0.0), 1.0)
+
+
 def prioritize(
     candidates: list[dict],
     priorities: dict[str, int],
     metadata: dict[str, dict],
-    analyses: dict[str, dict],
-    location: dict | None,
+    dietary_suitability: dict[str, float] | None = None,
+    meal_categories: list[MealCategory] | None = None,
+    time: str | None = None,
+    location: dict | None = None,
 ) -> list[dict]:
     """Combina relevância com as prioridades do usuário, sem critérios dominantes absolutos."""
     user_location = _coordinates(location)
@@ -156,29 +153,20 @@ def prioritize(
                 )
 
     max_distance = max(distances.values(), default=0.0)
+    hour = parse_hour(time)
     ranked = []
 
     for candidate in candidates:
         place_id = candidate["place_id"]
         place = metadata.get(place_id, {})
-        scores = analyses.get(place_id) or {}
         criteria = {
             "relevance": candidate["score"],
-            "dietary_suitability": scores.get("dietary"),
-            "distance": (
-                1 - distances[place_id] / max_distance
-                if place_id in distances and max_distance
-                else 1.0
-                if place_id in distances
-                else None
+            "dietary_suitability": (dietary_suitability or {}).get(place_id),
+            "distance": _distance_criterion(place_id, distances, max_distance),
+            "rating": _rating_criterion(place),
+            "meal_time": meal_time_score(
+                place.get("meal_categories"), meal_categories, hour
             ),
-            "rating": (
-                min(max(float(place["rating"]) / 5, 0.0), 1.0)
-                if place.get("rating") is not None
-                else None
-            ),
-            # shortcut: places não tem mais meal_time; ligar meal_categories quando houver filtro por refeição
-            "meal_time": place.get("meal_time"),
         }
         weights = {"relevance": 1, **priorities}
         available = [
@@ -196,6 +184,7 @@ def prioritize(
         ranked.append({**candidate, "score": score, "criteria": criteria})
 
     ranked.sort(key=lambda candidate: candidate["score"], reverse=True)
+
     for position, candidate in enumerate(ranked, start=1):
         candidate["position"] = position
 

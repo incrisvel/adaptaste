@@ -30,7 +30,9 @@ def get_nlp() -> "Language":
     return spacy.load("pt_core_news_sm")
 
 
-_stemmer = RSLPStemmer()
+@cache
+def get_stemmer() -> RSLPStemmer:
+    return RSLPStemmer()
 
 
 def clean_text(text: str) -> str:
@@ -51,7 +53,8 @@ def remove_stopwords(tokens: list[str]) -> list[str]:
 
 
 def stem(tokens: list[str]) -> list[str]:
-    return [_stemmer.stem(token) for token in tokens]
+    stemmer = get_stemmer()
+    return [stemmer.stem(token) for token in tokens]
 
 
 def lemmatize(tokens: list[str]) -> list[str]:

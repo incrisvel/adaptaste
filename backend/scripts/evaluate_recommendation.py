@@ -1,4 +1,4 @@
-"""Compara mecanismos, agregações e fusões contra um conjunto pequeno de consultas rotuladas.
+"""Compara corpus e fusões contra um conjunto pequeno de consultas rotuladas.
 
 Não escolhe configuração: imprime a tabela e o diagnóstico de viés para decisão humana.
 """
@@ -14,7 +14,7 @@ from core.db.mongo import db
 from nlp.artifacts import load_review_index
 from recommendation import candidate_retriever
 from recommendation.ranking_service import fuse
-from recommendation.relevance_scorer import RRF_K, aggregate
+from recommendation.relevance_scorer import RRF_K, place_rankings
 
 QUERIES = [
     (
@@ -51,61 +51,22 @@ QUERIES = [
     ),
 ]
 
-AGGREGATIONS = ("best", "top3", "mean3")
+def fused_ranking(results: dict[str, dict], k: int) -> list[str]:
+    rankings = place_rankings(results)
+    return [place["place_id"] for place in fuse(rankings, k)]
 
 
-def establishment_ranking(documents: list[dict], k: int, aggregation: str) -> list[dict]:
-    """Ranking de estabelecimentos com uma das três agregações avaliadas."""
-    if aggregation == "top3":
-        return aggregate(documents, k)
-
-    positions: dict[str, list[int]] = defaultdict(list)
-    for document in documents:
-        positions[document["place_id"]].append(document["position"])
-
-    places = []
-
-    for place_id, found in positions.items():
-        best = sorted(found)[:3]
-        if aggregation == "best":
-            score = 1 / (k + best[0])
-        elif aggregation == "mean3":
-            score = sum(1 / (k + position) for position in best) / len(best)
-        else:
-            raise ValueError(f"agregação desconhecida: {aggregation}")
-
-        places.append({"place_id": place_id, "score": score, "documents": []})
-
-    places.sort(key=lambda place: place["score"], reverse=True)
-
-    for position, place in enumerate(places, start=1):
-        place["position"] = position
-
-    return places
-
-
-def fused_ranking(results: dict[str, dict], k: int, aggregation: str) -> list[str]:
-    with_places = {
-        mechanism: {
-            **result,
-            "places": establishment_ranking(result["documents"], k, aggregation),
-        }
-        for mechanism, result in results.items()
-    }
-
-    return [place["place_id"] for place in fuse(with_places, k)]
-
-
-def borda_ranking(results: dict[str, dict], k: int, aggregation: str = "top3") -> list[str]:
-    """Linha de base: média do score de Borda normalizado, só nos mecanismos com dado."""
+def borda_ranking(results: dict[str, dict]) -> list[str]:
+    """Linha de base: média do score de Borda normalizado, só nos corpus com dado."""
+    rankings = place_rankings(results)
     totals: dict[str, float] = defaultdict(float)
     coverage: dict[str, float] = defaultdict(float)
 
-    for result in results.values():
+    for result in rankings.values():
         if result["skipped"]:
             continue
 
-        places = establishment_ranking(result["documents"], k, aggregation)
+        places = result["places"]
         total = len(places)
 
         for place in places:
@@ -195,31 +156,29 @@ async def main() -> None:
     configs: dict[str, list[dict[str, float]]] = defaultdict(list)
 
     for _, expected, results in dataset:
-        for mechanism in candidate_retriever.MECHANISMS:
-            ranked = [
-                place["place_id"]
-                for place in establishment_ranking(results[mechanism]["documents"], RRF_K, "top3")
-            ]
-            configs[mechanism].append(metrics(ranked, expected))
+        rankings = place_rankings(results)
+
+        for corpus in candidate_retriever.CORPORA:
+            ranked = [place["place_id"] for place in rankings[corpus]["places"]]
+            configs[corpus].append(metrics(ranked, expected))
 
         for k in (10, RRF_K):
-            for aggregation in AGGREGATIONS:
-                configs[f"rrf k={k} {aggregation}"].append(
-                    metrics(fused_ranking(results, k, aggregation), expected)
-                )
+            configs[f"rrf k={k}"].append(
+                metrics(fused_ranking(results, k), expected)
+            )
 
-        configs["borda"].append(metrics(borda_ranking(results, RRF_K), expected))
+        configs["borda"].append(metrics(borda_ranking(results), expected))
 
     print(f"Hit@1   Hit@3   Hit@5   MRR   (topo {args.k}, {len(dataset)} consultas)\n")
     for label, rows in configs.items():
         print(format_row(label, average(rows)))
 
-    print("\nposição do primeiro lugar esperado, por consulta — rrf k=60 top3")
-    chosen = "rrf k=60 top3"
+    print(f"\nposição do primeiro lugar esperado, por consulta — rrf k={RRF_K}")
+    chosen = f"rrf k={RRF_K}"
     top_lists: list[list[str]] = []
 
     for (query, expected, results), _ in zip(dataset, configs[chosen]):
-        ranked = fused_ranking(results, RRF_K, "top3")
+        ranked = fused_ranking(results, RRF_K)
         ranks = [ranked.index(place_id) + 1 for place_id in expected if place_id in ranked]
         print(f"  {query:<40} {min(ranks) if ranks else 'fora':>5}")
         top_lists.append(ranked[:10])

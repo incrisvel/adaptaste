@@ -2,9 +2,22 @@ from fastapi import APIRouter, Query
 
 from application import repository
 from application.dto import RecommendationRequest
+from domain.models.schedule import TIME_PATTERN, WEEKDAY_DESCRIPTION, Weekday
 from recommendation import engine
 
 router = APIRouter()
+
+
+def _eating_conditions(value: str | None) -> list[str] | None:
+    if not value:
+        return None
+
+    conditions = [
+        condition.strip()
+        for condition in value.split(",")
+        if condition.strip()
+    ]
+    return list(dict.fromkeys(conditions)) or None
 
 
 @router.get("/reviews")
@@ -22,6 +35,14 @@ async def list_recommendations(
     meal_time: int = Query(1, ge=1, le=5),
     latitude: float | None = None,
     longitude: float | None = None,
+    eating_conditions: str | None = None,
+    preferences_text: str | None = None,
+    day_of_week: Weekday | None = Query(
+        None, description=WEEKDAY_DESCRIPTION
+    ),
+    time: str | None = Query(
+        None, pattern=TIME_PATTERN, description="Horário no formato HH:MM"
+    ),
 ):
     location = (
         {"latitude": latitude, "longitude": longitude}
@@ -38,6 +59,11 @@ async def list_recommendations(
             "meal_time": meal_time,
         },
         location=location,
+        eating_conditions=_eating_conditions(eating_conditions),
+        preferences_text=preferences_text,
+        meal_categories=None,
+        day_of_week=day_of_week,
+        time=time,
     )
 
 
@@ -60,4 +86,9 @@ async def create_recommendations(
         k,
         priorities=request.priorities.model_dump(),
         location=request.location.model_dump() if request.location else None,
+        eating_conditions=request.profile.eating_conditions,
+        preferences_text=request.search.preferences_text,
+        meal_categories=request.search.meal_categories,
+        day_of_week=request.day_of_week,
+        time=request.time,
     )
