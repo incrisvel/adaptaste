@@ -1,0 +1,19 @@
+<button
+  class="ui-button"
+  [class.ui-button--primary]="variant === 'primary'"
+  [class.ui-button--secondary]="variant === 'secondary'"
+  [class.ui-button--ghost]="variant === 'ghost'"
+  [class.ui-button--icon]="variant === 'icon'"
+  [type]="type"
+  [disabled]="disabled || loading"
+  [attr.aria-label]="ariaLabel"
+  [attr.aria-busy]="loading ? 'true' : null"
+>
+  @if (loading) {
+    <span class="ui-button__spinner" aria-hidden="true"></span>
+  }
+
+  <span class="ui-button__content">
+    <ng-content />
+  </span>
+</button>

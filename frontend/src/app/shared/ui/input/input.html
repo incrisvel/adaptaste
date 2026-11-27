@@ -1,0 +1,19 @@
+<label class="ui-field">
+  @if (label) {
+    <span class="ui-field__label">{{ label }}</span>
+  }
+
+  <span class="ui-field__control">
+    <input
+      class="ui-input"
+      [type]="type"
+      [placeholder]="placeholder"
+      [attr.autocomplete]="autocomplete"
+      [attr.aria-label]="ariaLabel"
+      [value]="value ?? ''"
+      [disabled]="disabled"
+      (input)="handleInput($event)"
+      (blur)="touch()"
+    />
+  </span>
+</label>

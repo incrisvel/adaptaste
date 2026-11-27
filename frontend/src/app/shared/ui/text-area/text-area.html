@@ -1,0 +1,15 @@
+<label class="ui-field">
+  @if (label) {
+    <span class="ui-field__label">{{ label }}</span>
+  }
+
+  <textarea
+    class="ui-text-area"
+    [rows]="rows"
+    [placeholder]="placeholder"
+    [value]="value ?? ''"
+    [disabled]="disabled"
+    (input)="handleInput($event)"
+    (blur)="touch()"
+  ></textarea>
+</label>

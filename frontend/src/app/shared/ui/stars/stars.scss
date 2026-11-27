@@ -1,0 +1,15 @@
+:host {
+  display: inline-flex;
+}
+
+.ui-stars {
+  display: inline-flex;
+  gap: 0.05rem;
+  color: color-mix(in srgb, var(--ui-muted) 30%, transparent);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.ui-star--filled {
+  color: var(--ui-orange);
+}

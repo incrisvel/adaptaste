@@ -1,1 +1,105 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --ui-orange: #f97316;
+  --ui-orange-strong: #ea580c;
+  --ui-orange-soft: #fff0e5;
+  --ui-black: #0b0b0c;
+  --ui-ink: #1c1c1e;
+  --ui-muted: #6e6e73;
+  --ui-line: rgba(11, 11, 12, 0.08);
+  --ui-surface: #ffffff;
+  --ui-background: #f6f4f1;
+  --ui-green: #2fb85b;
+  --ui-green-soft: #e8f8ee;
+  --ui-radius-xs: 0.65rem;
+  --ui-radius-sm: 0.9rem;
+  --ui-radius-md: 1.25rem;
+  --ui-radius-lg: 1.75rem;
+  --ui-radius-pill: 999px;
+  --ui-shadow-soft: 0 18px 40px rgba(17, 17, 17, 0.08);
+  --ui-shadow-overlay: 0 24px 60px rgba(17, 17, 17, 0.16);
+  --ui-font:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--ui-background);
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.09), transparent 34rem),
+    var(--ui-background);
+  color: var(--ui-ink);
+  font-family: var(--ui-font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--ui-orange) 45%, transparent);
+  outline-offset: 2px;
+}
+
+.filters-backdrop {
+  background: transparent;
+}
+
+.filters-panel-pane {
+  width: min(23rem, calc(100vw - 2rem));
+  opacity: 0;
+  transform: translateY(-0.4rem) scale(0.98);
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.filters-panel-pane.is-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.filters-panel-pane.is-closing {
+  opacity: 0;
+  transform: translateY(-0.3rem) scale(0.985);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,7 +1,17 @@
 import asyncio
 from collections import Counter
 
-from application.router import list_recommendations
+from application.dto import (
+    EatingProfile,
+    PlaceSearch,
+    RecommendationPriorities,
+    RecommendationRequest,
+)
+from application.router import (
+    create_recommendations,
+    list_eating_conditions,
+    list_recommendations,
+)
 from recommendation import candidate_retriever, engine
 
 
@@ -40,6 +50,18 @@ def prepare(monkeypatch):
     monkeypatch.setattr(engine, "document_texts", lambda places, reviews: _async({}))
     monkeypatch.setattr(
         engine, "fetch_eating_conditions", lambda ids: _async({})
+    )
+    monkeypatch.setattr(
+        engine,
+        "top_rated_candidates",
+        lambda limit: _async([
+            {
+                "place_id": "p1",
+                "score": 1.0,
+                "coverage": 1.0,
+                "mechanisms": {},
+            }
+        ]),
     )
     monkeypatch.setattr(engine, "_reviews_indexed", lambda: Counter({"p1": 1, "p2": 2}))
 
@@ -124,6 +146,104 @@ def test_recommend_usa_dietary_runtime(monkeypatch):
     assert result[0]["place_id"] == "p1"
     assert result[0]["criteria"]["dietary_suitability"] == 1.0
     assert result[1]["criteria"]["dietary_suitability"] == 0.0
+
+
+def test_recommend_sem_consulta_usa_candidatos_iniciais(monkeypatch):
+    prepare(monkeypatch)
+
+    async def initial(limit):
+        return [
+            {
+                "place_id": "p2",
+                "score": 1.0,
+                "coverage": 1.0,
+                "mechanisms": {},
+            },
+            {
+                "place_id": "p1",
+                "score": 1.0,
+                "coverage": 1.0,
+                "mechanisms": {},
+            },
+        ]
+
+    monkeypatch.setattr(engine, "top_rated_candidates", initial)
+
+    result = asyncio.run(engine.recommend("", k=10))
+
+    assert [candidate["place_id"] for candidate in result] == ["p2", "p1"]
+    assert all(candidate["criteria"]["relevance"] == 1.0 for candidate in result)
+
+
+def test_recommend_usa_preferences_como_busca_quando_q_vazio(monkeypatch):
+    prepare(monkeypatch)
+    captured = {}
+
+    def encode(query):
+        captured["query"] = query
+        return {"raw": query, "lemmatized": ["x"], "bert": None}
+
+    monkeypatch.setattr(candidate_retriever, "encode_query", encode)
+
+    asyncio.run(engine.recommend("", k=1, preferences_text="vegano"))
+
+    assert captured["query"] == "vegano"
+
+
+def test_recommend_anexa_metadados_do_estabelecimento(monkeypatch):
+    prepare(monkeypatch)
+
+    async def metadata(ids):
+        return {
+            "p1": {
+                "rating": 4.5,
+                "image_url": "https://example.com/p1.jpg",
+                "address": "Rua A",
+                "coordinates": {"type": "Point", "coordinates": [-26.9, -49.0]},
+                "meal_categories": ["lunch"],
+            }
+        }
+
+    monkeypatch.setattr(engine, "place_metadata", metadata)
+
+    result = asyncio.run(engine.recommend("q", k=1))
+
+    assert result[0]["rating"] == 4.5
+    assert result[0]["image_url"] == "https://example.com/p1.jpg"
+    assert result[0]["address"] == "Rua A"
+    assert result[0]["meal_categories"] == ["lunch"]
+
+
+def test_list_eating_conditions_delega_para_o_corpus(monkeypatch):
+    async def options():
+        return [{"id": "vegan", "name": "Veganismo"}]
+
+    monkeypatch.setattr("application.router.list_condition_options", options)
+
+    assert asyncio.run(list_eating_conditions()) == [
+        {"id": "vegan", "name": "Veganismo"}
+    ]
+
+
+def test_create_recommendations_inclui_q_na_busca(monkeypatch):
+    captured = {}
+
+    async def fake_recommend(query, k, **kwargs):
+        captured.update(query=query, k=k, **kwargs)
+        return []
+
+    monkeypatch.setattr("application.router.engine.recommend", fake_recommend)
+    request = RecommendationRequest(
+        profile=EatingProfile(eating_summary="resumo"),
+        search=PlaceSearch(preferences_text="preferencias", meal_categories=["lunch"]),
+        priorities=RecommendationPriorities(),
+    )
+
+    asyncio.run(create_recommendations(request, k=5, q="vegano"))
+
+    assert captured["query"] == "vegano resumo preferencias lunch"
+    assert captured["k"] == 5
+    assert captured["meal_categories"] == ["lunch"]
 
 
 def test_get_recommendations_encaminha_prioridades_localizacao_e_perfil(monkeypatch):

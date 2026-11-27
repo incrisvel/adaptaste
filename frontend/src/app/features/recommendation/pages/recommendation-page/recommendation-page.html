@@ -1,0 +1,130 @@
+<section class="recommendation-page">
+  <header class="recommendation-hero">
+    <span class="recommendation-hero__eyebrow">Recomendações</span>
+    <h1>Onde comer<br />hoje?</h1>
+    <p>
+      Encontre lugares que respeitam o seu perfil, perto de você e no momento
+      certo.
+    </p>
+
+    <a class="recommendation-hero__profile" routerLink="/profile">
+      <span class="recommendation-hero__profile-dot"></span>
+      @if (conditionCount()) {
+        {{ conditionCount() }} condições no perfil
+      } @else if (profile().preferencesText.trim()) {
+        Perfil preenchido
+      } @else {
+        Completar perfil alimentar
+      }
+      <span aria-hidden="true">→</span>
+    </a>
+  </header>
+
+  <form class="recommendation-search" (ngSubmit)="submitSearch()">
+    <div class="recommendation-search__field">
+      <ui-input
+        name="q"
+        ariaLabel="Buscar restaurante, prato ou cozinha"
+        placeholder="Restaurante, prato ou cozinha..."
+        [ngModel]="store.query()"
+        (ngModelChange)="store.setQuery($event)"
+      />
+      <ui-button type="submit" [loading]="store.loading()">Buscar</ui-button>
+    </div>
+
+    <div class="recommendation-search__actions">
+      <div class="recommendation-search__trigger" #filtersTrigger>
+        <ui-button variant="ghost" (click)="openFilters()">
+          Filtros
+          @if (store.activeFilterCount()) {
+            <span class="recommendation-search__filter-count">
+              {{ store.activeFilterCount() }}
+            </span>
+          }
+        </ui-button>
+      </div>
+
+      <span class="recommendation-search__location">
+        <span
+          class="recommendation-search__location-dot"
+          [class.is-active]="store.location()"
+        ></span>
+        @if (store.location()) {
+          Perto de você
+        } @else {
+          Sem localização
+        }
+      </span>
+    </div>
+  </form>
+
+  @if (store.error()) {
+    <div class="recommendation-state recommendation-state--error">
+      <div>
+        <h2>Não deu para buscar agora.</h2>
+        <p>Tente novamente em instantes.</p>
+      </div>
+      <ui-button variant="ghost" (click)="submitSearch()">
+        Tentar de novo
+      </ui-button>
+    </div>
+  } @else {
+    <div class="recommendation-results">
+      <div class="recommendation-results__heading">
+        <div>
+          <h2>
+            @if (store.query().trim()) {
+              Resultados para “{{ store.query().trim() }}”
+            } @else {
+              Melhores para começar
+            }
+          </h2>
+          <p>
+            {{ store.results().length }}
+            {{ store.results().length === 1 ? 'lugar' : 'lugares' }}
+          </p>
+        </div>
+
+        @if (store.loading()) {
+          <span class="recommendation-results__loading" role="status">
+            Atualizando...
+          </span>
+        }
+      </div>
+
+      @if (store.loading() && !store.results().length) {
+        <div class="recommendation-skeleton" aria-hidden="true">
+          @for (item of [1, 2, 3]; track item) {
+            <div class="recommendation-skeleton__item">
+              <span class="recommendation-skeleton__image"></span>
+              <span class="recommendation-skeleton__lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
+            </div>
+          }
+        </div>
+      } @else if (!store.results().length) {
+        <div class="recommendation-state">
+          <div>
+            <h2>Nada por aqui ainda.</h2>
+            <p>
+              Tente outra busca ou reduza os filtros para ver mais
+              possibilidades.
+            </p>
+          </div>
+        </div>
+      } @else {
+        <div
+          class="recommendation-results__list"
+          [class.is-loading]="store.loading()"
+        >
+          @for (place of store.results(); track place.place_id) {
+            <recommendation-place-tile [place]="place" />
+          }
+        </div>
+      }
+    </div>
+  }
+</section>

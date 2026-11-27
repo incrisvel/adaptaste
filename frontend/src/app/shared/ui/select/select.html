@@ -1,0 +1,19 @@
+<label class="ui-field">
+  @if (label) {
+    <span class="ui-field__label">{{ label }}</span>
+  }
+
+  <span class="ui-field__control">
+    <select
+      class="ui-select"
+      [value]="value ?? ''"
+      [disabled]="disabled"
+      (change)="handleChange($event)"
+      (blur)="touch()"
+    >
+      @for (option of options; track option.value) {
+        <option [value]="option.value">{{ option.label }}</option>
+      }
+    </select>
+  </span>
+</label>

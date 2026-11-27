@@ -3,6 +3,7 @@ from fastapi import APIRouter, Query
 from application import repository
 from application.dto import RecommendationRequest
 from domain.models.schedule import TIME_PATTERN, WEEKDAY_DESCRIPTION, Weekday
+from nlp.corpus import list_eating_conditions as list_condition_options
 from recommendation import engine
 
 router = APIRouter()
@@ -23,6 +24,11 @@ def _eating_conditions(value: str | None) -> list[str] | None:
 @router.get("/reviews")
 async def list_reviews(limit: int = Query(5, ge=1, le=50), place_id: str | None = None):
     return await repository.list_reviews(limit, place_id)
+
+
+@router.get("/eating-conditions")
+async def list_eating_conditions():
+    return await list_condition_options()
 
 
 @router.get("/recommendations")
@@ -71,10 +77,12 @@ async def list_recommendations(
 async def create_recommendations(
     request: RecommendationRequest,
     k: int = Query(10, ge=1, le=50),
+    q: str = Query("", description="Busca textual"),
 ):
     query = " ".join(
         part
         for part in (
+            q,
             request.profile.eating_summary,
             request.search.preferences_text,
             " ".join(request.search.meal_categories),

@@ -1,0 +1,103 @@
+<div
+  class="filters-panel"
+  cdkTrapFocus
+  [cdkTrapFocusAutoCapture]="true"
+  (keydown.escape)="closed.emit()"
+>
+  <header class="filters-panel__header">
+    <div>
+      <span class="filters-panel__eyebrow">Ajuste fino</span>
+      <h2>Filtros</h2>
+    </div>
+    <ui-button
+      variant="icon"
+      ariaLabel="Fechar filtros"
+      (click)="closed.emit()"
+    >
+      ×
+    </ui-button>
+  </header>
+
+  <section class="filters-panel__section">
+    <h3>Prioridades</h3>
+
+    <div class="filters-panel__sliders">
+      <ui-slider
+        label="Adequação alimentar"
+        [ngModel]="store.priorities().dietary_suitability"
+        [ngModelOptions]="{ standalone: true }"
+        (ngModelChange)="setPriority('dietary_suitability', $event)"
+      />
+      <ui-slider
+        label="Distância"
+        [ngModel]="store.priorities().distance"
+        [ngModelOptions]="{ standalone: true }"
+        (ngModelChange)="setPriority('distance', $event)"
+      />
+      <ui-slider
+        label="Avaliação"
+        [ngModel]="store.priorities().rating"
+        [ngModelOptions]="{ standalone: true }"
+        (ngModelChange)="setPriority('rating', $event)"
+      />
+      <ui-slider
+        label="Momento da refeição"
+        [ngModel]="store.priorities().meal_time"
+        [ngModelOptions]="{ standalone: true }"
+        (ngModelChange)="setPriority('meal_time', $event)"
+      />
+    </div>
+  </section>
+
+  <section class="filters-panel__section">
+    <h3>Refeição</h3>
+    <div class="filters-panel__chips">
+      @for (option of mealOptions; track option.value) {
+        <ui-chip
+          [label]="option.label"
+          [selected]="isMealSelected(option.value)"
+          (toggled)="store.toggleMealCategory(option.value)"
+        />
+      }
+    </div>
+  </section>
+
+  <section class="filters-panel__section">
+    <div class="filters-panel__switch-row">
+      <div>
+        <h3>Aberto agora</h3>
+        <p>Filtre pelo horário atual ou escolha outro momento.</p>
+      </div>
+      <ui-switch
+        ariaLabel="Aberto agora"
+        [ngModel]="store.openNow()"
+        [ngModelOptions]="{ standalone: true }"
+        (ngModelChange)="store.setOpenNow($event)"
+      />
+    </div>
+
+    @if (!store.openNow()) {
+      <div class="filters-panel__schedule">
+        <ui-select
+          label="Dia da semana"
+          [options]="weekdayOptions"
+          [ngModel]="store.dayOfWeek()"
+          [ngModelOptions]="{ standalone: true }"
+          (ngModelChange)="store.setDayOfWeek($event)"
+        />
+        <ui-input
+          label="Horário"
+          type="time"
+          [ngModel]="store.time()"
+          [ngModelOptions]="{ standalone: true }"
+          (ngModelChange)="store.setTime($event)"
+        />
+      </div>
+    }
+  </section>
+
+  <footer class="filters-panel__footer">
+    <ui-button variant="ghost" (click)="reset()">Redefinir</ui-button>
+    <ui-button (click)="applied.emit()">Aplicar filtros</ui-button>
+  </footer>
+</div>

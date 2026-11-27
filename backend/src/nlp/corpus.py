@@ -77,11 +77,40 @@ async def place_metadata(place_ids: list[str]) -> dict[str, dict]:
             "id": 1,
             "rating": 1,
             "coordinates": 1,
+            "image_url": 1,
+            "address": 1,
+            "google_maps_url": 1,
             "meal_categories": 1,
             "opening_hours": 1,
         },
     )
     return {place["id"]: place for place in await cursor.to_list(None)}
+
+
+async def list_eating_conditions() -> list[dict[str, Any]]:
+    """Condições disponíveis para o perfil alimentar."""
+    cursor = db.eating_conditions.find(
+        {},
+        {"_id": 0, "id": 1, "name": 1},
+    ).sort("name", 1)
+    return await cursor.to_list(None)
+
+
+async def top_rated_candidates(limit: int) -> list[dict]:
+    """Candidatos iniciais quando ainda não há consulta ou perfil textual."""
+    cursor = db.places.find(
+        {"rating": {"$ne": None}},
+        {"_id": 0, "id": 1},
+    ).sort("rating", -1).limit(limit)
+    return [
+        {
+            "place_id": place["id"],
+            "score": 1.0,
+            "coverage": 1.0,
+            "mechanisms": {},
+        }
+        for place in await cursor.to_list(None)
+    ]
 
 
 async def fetch_eating_conditions(

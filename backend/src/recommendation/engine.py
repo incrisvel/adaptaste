@@ -9,6 +9,7 @@ from nlp.corpus import (
     fetch_eating_conditions,
     place_metadata,
     place_names,
+    top_rated_candidates,
 )
 from recommendation import candidate_retriever
 from recommendation.dietary import dietary_suitability
@@ -43,13 +44,21 @@ async def recommend(
     time: str | None = None,
 ) -> list[dict]:
     """Estabelecimentos para a consulta, com as evidências de cada etapa."""
-    encoded = candidate_retriever.encode_query(query)
-    retrievals = candidate_retriever.retrieve_all(encoded)
-    rankings = place_rankings(retrievals)
-    candidates = fuse(rankings, rrf_k)
+    search_query = query.strip() or (preferences_text or "").strip()
+
+    if search_query:
+        encoded = candidate_retriever.encode_query(search_query)
+        retrievals = candidate_retriever.retrieve_all(encoded)
+        rankings = place_rankings(retrievals)
+        candidates = fuse(rankings, rrf_k)
+        review_ids = [
+            document["doc_id"] for document in retrievals["review"]["documents"]
+        ]
+    else:
+        candidates = await top_rated_candidates(max(k * 5, 30))
+        review_ids = []
 
     place_ids = [candidate["place_id"] for candidate in candidates]
-    review_ids = [document["doc_id"] for document in retrievals["review"]["documents"]]
     names, metadata, conditions, texts = await gather(
         place_names(place_ids),
         place_metadata(place_ids),
@@ -82,6 +91,14 @@ async def recommend(
     reviews_indexed = _reviews_indexed()
 
     for candidate in ranked:
-        candidate["reviews_indexed"] = reviews_indexed[candidate["place_id"]]
+        place = metadata.get(candidate["place_id"], {})
+        candidate.update({
+            "rating": place.get("rating"),
+            "image_url": place.get("image_url"),
+            "address": place.get("address"),
+            "coordinates": place.get("coordinates"),
+            "meal_categories": place.get("meal_categories"),
+            "reviews_indexed": reviews_indexed[candidate["place_id"]],
+        })
 
     return ranked[:k]

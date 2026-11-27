@@ -1,0 +1,61 @@
+<article class="place-tile">
+  <div class="place-tile__media">
+    @if (place.image_url && !imageFailed()) {
+      <img
+        class="place-tile__image"
+        [src]="place.image_url"
+        [alt]="place.name ?? 'Estabelecimento'"
+        loading="lazy"
+        (error)="imageFailed.set(true)"
+      />
+    } @else {
+      <div class="place-tile__placeholder" aria-hidden="true">
+        {{ initial }}
+      </div>
+    }
+
+    <span class="place-tile__score">
+      <strong>{{ score }}</strong>
+      <span>match</span>
+    </span>
+  </div>
+
+  <div class="place-tile__body">
+    <div class="place-tile__title-row">
+      <h3>{{ place.name ?? 'Estabelecimento' }}</h3>
+      <span class="place-tile__position">#{{ place.position }}</span>
+    </div>
+
+    <div class="place-tile__meta">
+      <span class="place-tile__rating">
+        <ui-stars
+          [rating]="place.rating"
+          [label]="'Avaliação ' + rating + ' de 5'"
+        />
+        <strong>{{ rating }}</strong>
+      </span>
+
+      @if (hasDistance) {
+        <span class="place-tile__separator">·</span>
+        <span>{{ distance }}</span>
+      }
+
+      @if (place.reviews_indexed) {
+        <span class="place-tile__separator">·</span>
+        <span>{{ place.reviews_indexed }} avaliações</span>
+      }
+    </div>
+
+    @if (place.address) {
+      <p class="place-tile__address">{{ place.address }}</p>
+    }
+
+    @if (mealLabels.length) {
+      <div class="place-tile__tags">
+        @for (label of mealLabels; track label) {
+          <span>{{ label }}</span>
+        }
+      </div>
+    }
+  </div>
+</article>

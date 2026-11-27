@@ -1,0 +1,69 @@
+:host {
+  display: inline-flex;
+}
+
+.ui-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-surface);
+  box-shadow: inset 0 0 0 1px var(--ui-line);
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease,
+    transform 140ms ease;
+}
+
+.ui-chip:hover {
+  background: color-mix(in srgb, var(--ui-orange) 8%, var(--ui-surface));
+}
+
+.ui-chip--selected {
+  background: var(--ui-black);
+  color: var(--ui-surface);
+  box-shadow: none;
+}
+
+.ui-chip--disabled {
+  opacity: 0.5;
+}
+
+.ui-chip__body {
+  border: 0;
+  border-radius: var(--ui-radius-pill);
+  background: transparent;
+  color: inherit;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ui-chip--selected .ui-chip__body {
+  padding-right: 0.35rem;
+}
+
+.ui-chip__remove {
+  display: grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-right: 0.3rem;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ui-surface) 18%, transparent);
+  color: inherit;
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.ui-chip__remove:hover {
+  background: color-mix(in srgb, var(--ui-orange) 65%, transparent);
+  color: var(--ui-black);
+}
+
+.ui-chip:active {
+  transform: scale(0.97);
+}

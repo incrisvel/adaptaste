@@ -181,7 +181,12 @@ def prioritize(
             if total_weight
             else 0.0
         )
-        ranked.append({**candidate, "score": score, "criteria": criteria})
+        ranked.append({
+            **candidate,
+            "score": score,
+            "criteria": criteria,
+            "distance_km": distances.get(place_id),
+        })
 
     ranked.sort(key=lambda candidate: candidate["score"], reverse=True)
 

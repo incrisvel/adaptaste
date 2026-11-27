@@ -1,0 +1,5 @@
+<span class="ui-stars" [attr.aria-label]="label || null">
+  @for (filled of stars; track $index) {
+    <span class="ui-star" [class.ui-star--filled]="filled" aria-hidden="true">★</span>
+  }
+</span>

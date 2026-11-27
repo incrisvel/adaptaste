@@ -1,0 +1,26 @@
+<span
+  class="ui-chip"
+  [class.ui-chip--selected]="selected"
+  [class.ui-chip--disabled]="disabled"
+>
+  <button
+    type="button"
+    class="ui-chip__body"
+    [disabled]="disabled"
+    [attr.aria-pressed]="selected"
+    (click)="toggle()"
+  >
+    {{ label }}
+  </button>
+
+  @if (selected && removable) {
+    <button
+      type="button"
+      class="ui-chip__remove"
+      [attr.aria-label]="'Remover ' + label"
+      (click)="remove($event)"
+    >
+      ×
+    </button>
+  }
+</span>

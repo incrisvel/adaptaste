@@ -1,0 +1,11 @@
+<div class="condition-chips">
+  @for (condition of rows; track condition.id) {
+    <ui-chip
+      [label]="condition.name"
+      [selected]="isSelected(condition.id)"
+      [removable]="true"
+      (toggled)="toggled.emit(condition.id)"
+      (removed)="removed.emit(condition.id)"
+    />
+  }
+</div>

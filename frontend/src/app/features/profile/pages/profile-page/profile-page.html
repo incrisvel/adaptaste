@@ -1,0 +1,73 @@
+<section class="profile-page">
+  <header class="profile-hero">
+    <span class="profile-hero__eyebrow">Perfil alimentar</span>
+    <h1>Suas restrições,<br />do seu jeito.</h1>
+    <p>
+      Conte o que você evita ou precisa. O AdapTaste usa essas informações para
+      encontrar lugares que combinam com você.
+    </p>
+  </header>
+
+  <form class="profile-card" (ngSubmit)="save()">
+    <div class="profile-card__heading">
+      <div>
+        <h2>Como podemos cuidar de você?</h2>
+        <p>Quanto mais contexto, melhores as recomendações.</p>
+      </div>
+      <span class="profile-card__badge">local</span>
+    </div>
+
+    <ui-text-area
+      label="Restrições e preferências"
+      name="preferencesText"
+      placeholder="Ex.: sou celíaco, evito lactose e prefiro comida caseira..."
+      [rows]="5"
+      [ngModel]="preferencesText()"
+      (ngModelChange)="updatePreferences($event)"
+    />
+
+    <section class="profile-conditions">
+      <div class="profile-conditions__heading">
+        <div>
+          <h3>Condições alimentares</h3>
+          <p>Toque para marcar. As selecionadas aparecem com um X.</p>
+        </div>
+
+        @if (selectedConditions().length) {
+          <span class="profile-conditions__count">
+            {{ selectedConditions().length }}
+          </span>
+        }
+      </div>
+
+      @if (conditionsLoading()) {
+        <p class="profile-conditions__feedback">Carregando condições...</p>
+      } @else {
+        @if (conditionsError()) {
+          <div class="profile-conditions__error">
+            <p>Não foi possível carregar as condições. Tente novamente.</p>
+            <ui-button variant="ghost" (click)="retryConditions()">
+              Tentar de novo
+            </ui-button>
+          </div>
+        }
+
+        <profile-condition-chips
+          [conditions]="conditions()"
+          [selectedIds]="selectedConditions()"
+          (toggled)="toggleCondition($event)"
+          (removed)="removeCondition($event)"
+        />
+      }
+    </section>
+
+    <footer class="profile-card__actions">
+      <ui-button type="submit">Salvar perfil</ui-button>
+      <ui-button variant="ghost" (click)="clear()">Limpar perfil</ui-button>
+
+      @if (savedMessage()) {
+        <p class="profile-card__saved" role="status">{{ savedMessage() }}</p>
+      }
+    </footer>
+  </form>
+</section>

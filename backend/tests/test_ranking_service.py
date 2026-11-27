@@ -111,6 +111,7 @@ def test_prioritize_aplica_pesos_sem_zerar_os_outros_criterios():
     assert ranked[0]["criteria"]["distance"] == pytest.approx(1.0)
     assert ranked[0]["criteria"]["rating"] == pytest.approx(0.8)
     assert ranked[0]["criteria"]["dietary_suitability"] == 1.0
+    assert ranked[0]["distance_km"] == pytest.approx(0.0)
     assert ranked[0]["score"] < 1.0
     assert ranked[0]["score"] > ranked[1]["score"]
 
@@ -147,6 +148,7 @@ def test_prioritize_ignora_criterio_sem_dados():
     assert ranked[0]["criteria"]["distance"] is None
     assert ranked[0]["criteria"]["meal_time"] is None
     assert ranked[0]["criteria"]["dietary_suitability"] is None
+    assert ranked[0]["distance_km"] is None
     assert ranked[0]["score"] == pytest.approx(0.5)
 
 
