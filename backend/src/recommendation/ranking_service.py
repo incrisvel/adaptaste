@@ -67,13 +67,27 @@ def rerank(
     candidates: list[dict],
     names: dict[str, str],
 ) -> list[dict]:
-    """Normaliza a relevância da fusão e anexa o nome do estabelecimento."""
-    top = max((candidate["score"] for candidate in candidates), default=0.0) or 1.0
+    """Normaliza a relevância da fusão em 0–1 e anexa o nome do estabelecimento.
+
+    Min-max (não divisão pelo topo): os scores do RRF ficam comprimidos numa
+    faixa estreita, e só esticando até 0–1 a relevância pesa o mesmo que os
+    critérios binários (horário, dieta) na combinação seguinte.
+    """
+    scores = [candidate["score"] for candidate in candidates]
+    lowest = min(scores, default=0.0)
+    highest = max(scores, default=0.0)
+    span = highest - lowest
+
+    def normalized(score: float) -> float:
+        if span:
+            return (score - lowest) / span
+        return 1.0 if score > 0 else 0.0
+
     ranked = [
         {
             **candidate,
             "name": names.get(candidate["place_id"]),
-            "score": candidate["score"] / top,
+            "score": normalized(candidate["score"]),
         }
         for candidate in candidates
     ]
@@ -139,7 +153,10 @@ def prioritize(
     time: str | None = None,
     location: dict | None = None,
 ) -> list[dict]:
-    """Combina relevância com as prioridades do usuário, sem critérios dominantes absolutos."""
+    """Combina relevância (2/3) com as prioridades do usuário (1/3).
+
+    A consulta é a base da recomendação; as prioridades ajustam o desempate.
+    """
     user_location = _coordinates(location)
     distances = {}
 
@@ -153,7 +170,7 @@ def prioritize(
                 )
 
     max_distance = max(distances.values(), default=0.0)
-    hour = parse_hour(time)
+    hour = parse_hour(time) if time else None
     ranked = []
 
     for candidate in candidates:
@@ -168,7 +185,12 @@ def prioritize(
                 place.get("meal_categories"), meal_categories, hour
             ),
         }
-        weights = {"relevance": 1, **priorities}
+        # Relevância = 2/3 do score; as prioridades dividem o 1/3 restante.
+        # Sem isso a busca fica refém de rating/horário, que não mudam com o termo.
+        weights = {
+            "relevance": 2 * sum(priorities.values()) or 1,
+            **priorities,
+        }
         available = [
             criterion
             for criterion, value in criteria.items()

@@ -69,7 +69,7 @@ def test_fuse_guarda_o_resultado_de_cada_corpus():
     assert fused[0]["mechanisms"]["review"]["position"] == 1
 
 
-def test_rerank_normaliza_a_relevancia_no_topo():
+def test_rerank_normaliza_a_relevancia_entre_os_candidatos():
     candidates = [
         {"place_id": "p1", "score": 0.5, "mechanisms": {}},
         {"place_id": "p2", "score": 0.25, "mechanisms": {}},
@@ -79,8 +79,37 @@ def test_rerank_normaliza_a_relevancia_no_topo():
 
     assert ranked[0]["place_id"] == "p1"
     assert ranked[0]["score"] == pytest.approx(1.0)
-    assert ranked[1]["score"] == pytest.approx(0.5)
+    assert ranked[1]["score"] == pytest.approx(0.0)
     assert ranked[0]["name"] == "A"
+
+
+def test_rerank_mantem_relevancia_quando_todos_os_scores_sao_iguais():
+    candidates = [
+        {"place_id": "p1", "score": 1.0, "mechanisms": {}},
+        {"place_id": "p2", "score": 1.0, "mechanisms": {}},
+    ]
+
+    ranked = rerank(candidates, names={})
+
+    assert [candidate["score"] for candidate in ranked] == [1.0, 1.0]
+
+
+def test_prioritize_relevancia_vence_prioridades_quando_prioridades_iguais():
+    candidates = [
+        {"place_id": "p1", "score": 1.0, "name": "A"},
+        {"place_id": "p2", "score": 0.0, "name": "B"},
+    ]
+    priorities = {
+        "dietary_suitability": 3,
+        "distance": 3,
+        "rating": 3,
+        "meal_time": 3,
+    }
+    metadata = {"p1": {"rating": 3.0}, "p2": {"rating": 5.0}}
+
+    ranked = prioritize(candidates, priorities, metadata)
+
+    assert ranked[0]["place_id"] == "p1"
 
 
 def test_prioritize_aplica_pesos_sem_zerar_os_outros_criterios():

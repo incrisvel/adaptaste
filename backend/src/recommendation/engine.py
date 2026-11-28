@@ -70,7 +70,8 @@ async def recommend(
     open_candidates = [
         candidate
         for candidate in candidates
-        if is_open(
+        if time is None
+        or is_open(
             metadata.get(candidate["place_id"], {}).get("opening_hours"),
             day_of_week,
             time,

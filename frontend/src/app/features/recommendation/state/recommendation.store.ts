@@ -35,9 +35,9 @@ export class RecommendationStore {
     ...DEFAULT_PRIORITIES,
   });
   readonly mealCategories = signal<MealCategory[]>([]);
-  readonly openNow = signal(true);
-  readonly dayOfWeek = signal<Weekday>(todayWeekday());
-  readonly time = signal(currentTime());
+  readonly openNow = signal(false);
+  readonly dayOfWeek = signal<Weekday | null>(null);
+  readonly time = signal<string | null>(null);
   readonly location = signal<UserLocation | null>(null);
 
   readonly activeFilterCount = computed(() => {
@@ -47,7 +47,7 @@ export class RecommendationStore {
       count += 1;
     }
 
-    if (!this.openNow()) {
+    if (this.openNow() || this.dayOfWeek() || this.time()) {
       count += 1;
     }
 
@@ -88,25 +88,25 @@ export class RecommendationStore {
     this.openNow.set(openNow);
 
     if (!openNow) {
-      this.dayOfWeek.set(todayWeekday());
-      this.time.set(currentTime());
+      this.dayOfWeek.set(null);
+      this.time.set(null);
     }
   }
 
   setDayOfWeek(day: string): void {
-    this.dayOfWeek.set(day as Weekday);
+    this.dayOfWeek.set(day ? (day as Weekday) : null);
   }
 
   setTime(time: string): void {
-    this.time.set(time);
+    this.time.set(time || null);
   }
 
   resetFilters(): void {
     this.priorities.set({ ...DEFAULT_PRIORITIES });
     this.mealCategories.set([]);
-    this.openNow.set(true);
-    this.dayOfWeek.set(todayWeekday());
-    this.time.set(currentTime());
+    this.openNow.set(false);
+    this.dayOfWeek.set(null);
+    this.time.set(null);
   }
 
   async initialize(profile: UserProfile): Promise<void> {

@@ -30,15 +30,19 @@ def _category(value: str) -> str:
 def meal_time_score(
     place_categories: list[str] | None,
     requested_categories: list[MealCategory] | None,
-    hour: int,
+    hour: int | None,
 ) -> float | None:
     """Adequação ao horário ou às categorias de refeição pedidas pelo usuário.
 
     Quando o usuário informa categorias, elas substituem o horário por completo.
-    Sem categorias informadas, o horário corrente (ou o informado) define a
-    preferência, que é um sinal mais fraco.
+    Sem categorias informadas, o horário informado define a preferência, que é
+    um sinal mais fraco. Sem horário, o critério não existe: o relógio do
+    servidor não deve decidir a busca.
     """
     if not place_categories:
+        return None
+
+    if not requested_categories and hour is None:
         return None
 
     preferred = (

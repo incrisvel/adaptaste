@@ -37,7 +37,10 @@ import { RecommendationStore } from '../../state/recommendation.store';
 export class FiltersPanelComponent {
   readonly store = inject(RecommendationStore);
 
-  readonly weekdayOptions = WEEKDAY_OPTIONS;
+  readonly weekdayOptions = [
+    { value: '', label: 'Qualquer dia' },
+    ...WEEKDAY_OPTIONS,
+  ];
   readonly mealOptions = MEAL_CATEGORY_OPTIONS;
 
   @Output() applied = new EventEmitter<void>();

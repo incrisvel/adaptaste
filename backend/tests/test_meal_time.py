@@ -29,3 +29,7 @@ def test_meal_time_categorias_informadas_substituem_horario():
 
 def test_meal_time_sem_categorias_do_lugar_e_indisponivel():
     assert meal_time_score([], ["dinner"], 20) is None
+
+
+def test_meal_time_sem_horario_e_sem_categorias_e_indisponivel():
+    assert meal_time_score(["lunch"], None, None) is None

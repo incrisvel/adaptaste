@@ -117,6 +117,28 @@ def test_recommend_descarta_estabelecimento_fechado(monkeypatch):
     assert [candidate["place_id"] for candidate in result] == ["p2"]
 
 
+def test_recommend_sem_horario_nao_descarta_estabelecimento_fechado(monkeypatch):
+    prepare(monkeypatch)
+    monkeypatch.setattr(engine, "is_open", lambda *args, **kwargs: False)
+
+    result = asyncio.run(engine.recommend("q", k=10))
+
+    assert [candidate["place_id"] for candidate in result] == ["p1", "p2"]
+
+
+def test_recommend_sem_horario_nao_usa_meal_time_do_relogio(monkeypatch):
+    prepare(monkeypatch)
+
+    async def metadata(ids):
+        return {"p1": {"meal_categories": ["breakfast", "lunch", "dinner"]}}
+
+    monkeypatch.setattr(engine, "place_metadata", metadata)
+
+    result = asyncio.run(engine.recommend("q", k=1))
+
+    assert result[0]["criteria"]["meal_time"] is None
+
+
 def test_recommend_usa_dietary_runtime(monkeypatch):
     prepare(monkeypatch)
 
