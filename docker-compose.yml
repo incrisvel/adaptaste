@@ -1,0 +1,118 @@
+name: nlp-reviews
+
+x-backend: &backend
+  build: ./backend
+  image: nlp-reviews-backend
+  working_dir: /app
+  volumes:
+    - ./backend:/app
+    - hf_cache:/root/.cache/huggingface
+  environment:
+    # Sobrescreve o backend/.env, que aponta para localhost.
+    MONGO_URI: mongodb://adaptaste:adaptaste123@mongo:27017/reviews?authSource=admin
+
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    environment:
+      # Placeholders: root user is only created on an empty volume, so changing
+      # these later needs `docker compose down -v`.
+      MONGO_INITDB_ROOT_USERNAME: adaptaste
+      MONGO_INITDB_ROOT_PASSWORD: adaptaste123
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - -u
+        - adaptaste
+        - -p
+        - adaptaste123
+        - --authenticationDatabase
+        - admin
+        - --eval
+        - db.adminCommand('ping')
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # One-shot: importa os dumps nas collections places, eating_conditions e
+  # reviews. Uma collection já populada é pulada, então `up` repetido não
+  # duplica nem apaga o resultado do `make preprocess`.
+  mongo-seed:
+    image: mongo:7
+    restart: "no"
+    depends_on:
+      mongo:
+        condition: service_healthy
+    volumes:
+      - ./reviews.places.json:/dumps/places.json:ro
+      - ./reviews.eating_conditions.json:/dumps/eating_conditions.json:ro
+      - ./reviews.reviews.json:/dumps/reviews.json:ro
+    entrypoint:
+      - sh
+      - -c
+      - |
+        uri='mongodb://adaptaste:adaptaste123@mongo:27017/reviews?authSource=admin'
+        for collection in places eating_conditions reviews; do
+          count=$$(mongosh "$$uri" --quiet --eval "db.$$collection.countDocuments({})")
+          if [ "$${count:-0}" = "0" ]; then
+            mongoimport --uri "$$uri" --collection "$$collection" --file "/dumps/$$collection.json" --jsonArray
+          fi
+        done
+
+  # One-shot: completa o preprocess (13 reviews e 18 lugares vêm sem lema nos
+  # dumps) e gera os artefatos. Pula tudo quando os artefatos já existem, pois
+  # o BERTimbau sobre ~20 mil reviews leva dezenas de minutos.
+  backend-setup:
+    <<: *backend
+    restart: "no"
+    depends_on:
+      mongo-seed:
+        condition: service_completed_successfully
+    command:
+      - sh
+      - -c
+      - |
+        if [ -f artifacts/place_index.json ] && [ -f artifacts/bert_embeddings.npy ]; then
+          echo "artefatos já existem, pulando geração"
+        else
+          make preprocess artifacts
+        fi
+
+  backend:
+    <<: *backend
+    depends_on:
+      backend-setup:
+        condition: service_completed_successfully
+    ports:
+      - "8000:8000"
+    command: make run
+
+  frontend:
+    image: node:22-bookworm-slim
+    working_dir: /app
+    depends_on:
+      backend:
+        condition: service_started
+    environment:
+      NG_CLI_ANALYTICS: "false"
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+    command:
+      - sh
+      - -c
+      - "[ -d node_modules/@angular/cli ] || npm ci; npx ng serve --host 0.0.0.0 --port 4200 --proxy-config proxy.docker.conf.json"
+    ports:
+      - "4200:4200"
+
+volumes:
+  mongo_data:
+  frontend_node_modules:
+  hf_cache:

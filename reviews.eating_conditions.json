@@ -1,0 +1,424 @@
+[{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b4f"
+  },
+  "id": "diabetes",
+  "name": "Diabetes",
+  "related_terms": [
+    "diabético",
+    "diabética",
+    "diabetes",
+    "sem açúcar",
+    "baixo açúcar",
+    "low carb",
+    "diabetes tipo 1",
+    "diabetes tipo 2",
+    "diabetes mellitus",
+    "pré-diabético",
+    "pré-diabética",
+    "pré-diabetes",
+    "glicemia alta",
+    "controle glicêmico",
+    "controle de glicemia",
+    "zero açúcar",
+    "açúcar zero",
+    "sem adição de açúcar",
+    "sem açúcar adicionado",
+    "dieta para diabéticos",
+    "restrição de açúcar",
+    "pouco açúcar"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b50"
+  },
+  "id": "celiac",
+  "name": "Doença celíaca",
+  "related_terms": [
+    "celíaco",
+    "celíaca",
+    "doença celíaca",
+    "sem glúten",
+    "gluten free",
+    "glutenfree",
+    "livre de glúten",
+    "zero glúten",
+    "não contém glúten",
+    "dieta sem glúten",
+    "comida sem glúten",
+    "opção sem glúten",
+    "opções sem glúten",
+    "alergia ao glúten",
+    "alérgico a glúten",
+    "alérgica a glúten",
+    "celíacos"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b51"
+  },
+  "id": "vegan",
+  "name": "Veganismo",
+  "related_terms": [
+    "vegano",
+    "vegana",
+    "veganismo",
+    "100% vegetal",
+    "à base de plantas",
+    "plant based",
+    "baseado em plantas",
+    "totalmente vegetal",
+    "vegan",
+    "dieta vegana",
+    "prato vegano",
+    "opção vegana",
+    "cardápio vegano",
+    "restaurante vegano",
+    "comida vegana",
+    "sem origem animal",
+    "sem produtos de origem animal",
+    "sem derivados animais",
+    "sem proteína animal",
+    "sem produtos de origem animal",
+    "veganas",
+    "veganos",
+    "opções veganas",
+    "pratos veganos"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b52"
+  },
+  "id": "vegetarian",
+  "name": "Vegetarianismo",
+  "related_terms": [
+    "vegetariano",
+    "vegetariana",
+    "vegetarianismo",
+    "sem carne",
+    "não como carne",
+    "não consumo carne",
+    "dieta vegetariana",
+    "prato vegetariano",
+    "opção vegetariana",
+    "cardápio vegetariano",
+    "restaurante vegetariano",
+    "comida vegetariana",
+    "veggie",
+    "vegetarian",
+    "ovolactovegetariano",
+    "ovolactovegetariana",
+    "lactovegetariano",
+    "ovovegetariano",
+    "vegetarianas",
+    "vegetarianos",
+    "opções vegetarianas",
+    "pratos vegetarianos",
+    "vegetarienne"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b53"
+  },
+  "id": "lactose_intolerance",
+  "name": "Intolerância à lactose",
+  "related_terms": [
+    "intolerante à lactose",
+    "intolerância à lactose",
+    "sem lactose",
+    "lactose free",
+    "zero lactose",
+    "lactose zero",
+    "0% lactose",
+    "livre de lactose",
+    "isento de lactose",
+    "dieta sem lactose",
+    "não tolero lactose",
+    "evito lactose",
+    "má absorção de lactose",
+    "deficiência de lactase",
+    "problema com lactose",
+    "pouca lactose",
+    "não pode consumir lactose"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b54"
+  },
+  "id": "milk_allergy",
+  "name": "Alergia à proteína do leite",
+  "related_terms": [
+    "alergia ao leite",
+    "alergia à proteína do leite",
+    "aplv",
+    "sem leite",
+    "alérgico ao leite",
+    "alérgica ao leite",
+    "alérgico a leite",
+    "alergia ao leite de vaca",
+    "alergia à proteína do leite de vaca",
+    "alérgico à proteína do leite",
+    "alérgica à proteína do leite",
+    "alergia à caseína",
+    "alergia a laticínios",
+    "alérgico a laticínios",
+    "sem laticínios",
+    "sem lácteos",
+    "sem derivados de leite",
+    "sem leite e derivados",
+    "dairy free"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b55"
+  },
+  "id": "gluten_sensitivity",
+  "name": "Sensibilidade ao glúten",
+  "related_terms": [
+    "sensível ao glúten",
+    "sensibilidade ao glúten",
+    "restrição ao glúten",
+    "sensibilidade não celíaca ao glúten",
+    "intolerância ao glúten",
+    "intolerante ao glúten",
+    "sensível a glúten",
+    "não tolero glúten",
+    "evito glúten",
+    "evito comer glúten",
+    "problema com glúten",
+    "não pode comer glúten",
+    "não pode consumir glúten"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b56"
+  },
+  "id": "egg_allergy",
+  "name": "Alergia a ovo",
+  "related_terms": [
+    "alérgico a ovo",
+    "alérgica a ovo",
+    "alergia a ovo",
+    "sem ovo",
+    "alergia ao ovo",
+    "alérgico ao ovo",
+    "alérgica ao ovo",
+    "alergia a ovos",
+    "alérgico a ovos",
+    "alérgica a ovos",
+    "alergia à clara do ovo",
+    "sem ovos",
+    "sem derivados de ovo",
+    "livre de ovo",
+    "não posso comer ovo"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b57"
+  },
+  "id": "peanut_allergy",
+  "name": "Alergia a amendoim",
+  "related_terms": [
+    "alérgico a amendoim",
+    "alérgica a amendoim",
+    "alergia a amendoim",
+    "sem amendoim",
+    "alergia ao amendoim",
+    "alérgico ao amendoim",
+    "alérgica ao amendoim",
+    "alergia a amendoins",
+    "livre de amendoim",
+    "não posso comer amendoim",
+    "sem derivados de amendoim"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b58"
+  },
+  "id": "low_sodium",
+  "name": "Restrição de sódio",
+  "related_terms": [
+    "baixo sódio",
+    "pouco sal",
+    "hipossódico",
+    "hipossódica",
+    "dieta hipossódica",
+    "pouco sódio",
+    "baixo teor de sódio",
+    "reduzido em sódio",
+    "menos sal",
+    "sem adição de sal",
+    "sem excesso de sal",
+    "restrição de sal",
+    "reduzir sal",
+    "controle de sal",
+    "low sodium"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b59"
+  },
+  "id": "pescatarian",
+  "name": "Pescetarianismo",
+  "related_terms": [
+    "pescetariano",
+    "pescetariana",
+    "pescetarianismo",
+    "sem carne vermelha",
+    "pescatariano",
+    "pescatariana",
+    "pescatarianismo",
+    "dieta pescetariana",
+    "dieta pescatariana",
+    "pescetarian",
+    "pescatarian",
+    "só como peixe",
+    "como apenas peixe",
+    "como peixe mas não carne"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b5a"
+  },
+  "id": "halal",
+  "name": "Alimentação halal",
+  "related_terms": [
+    "halal",
+    "comida halal",
+    "alimentação halal",
+    "cozinha halal",
+    "carne halal",
+    "abate halal",
+    "certificação halal",
+    "certificado halal"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b5b"
+  },
+  "id": "kosher",
+  "name": "Alimentação kosher",
+  "related_terms": [
+    "kosher",
+    "comida kosher",
+    "alimentação kosher",
+    "cozinha kosher",
+    "certificação kosher",
+    "certificado kosher",
+    "kasher",
+    "casher",
+    "kashrut",
+    "cashrut"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b5c"
+  },
+  "id": "shellfish_allergy",
+  "name": "Alergia a frutos do mar e crustáceos",
+  "related_terms": [
+    "alergia a frutos do mar",
+    "alérgico a frutos do mar",
+    "alérgica a frutos do mar",
+    "alergia a crustáceos",
+    "alérgico a crustáceos",
+    "alérgica a crustáceos",
+    "alergia a camarão",
+    "alérgico a camarão",
+    "alérgica a camarão",
+    "alergia a marisco",
+    "alérgico a marisco",
+    "alérgica a marisco",
+    "sem frutos do mar",
+    "sem crustáceos",
+    "sem camarão",
+    "sem mariscos"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b5d"
+  },
+  "id": "fish_allergy",
+  "name": "Alergia a peixe",
+  "related_terms": [
+    "alergia a peixe",
+    "alergia a peixes",
+    "alérgico a peixe",
+    "alérgica a peixe",
+    "sem peixe",
+    "livre de peixe"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b5e"
+  },
+  "id": "tree_nut_allergy",
+  "name": "Alergia a oleaginosas e castanhas",
+  "related_terms": [
+    "alergia a castanhas",
+    "alérgico a castanhas",
+    "alérgica a castanhas",
+    "alergia a oleaginosas",
+    "alérgico a oleaginosas",
+    "alergia a nozes",
+    "alérgico a nozes",
+    "alérgica a nozes",
+    "alergia a frutos secos",
+    "alérgico a frutos secos",
+    "alergia a amêndoas",
+    "alergia a castanha de caju",
+    "alergia a castanha do pará",
+    "sem castanhas",
+    "sem nozes",
+    "sem oleaginosas",
+    "sem frutos secos"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b5f"
+  },
+  "id": "soy_allergy",
+  "name": "Alergia a soja",
+  "related_terms": [
+    "alergia à soja",
+    "alérgico à soja",
+    "alérgica à soja",
+    "sem soja",
+    "livre de soja",
+    "sem derivados de soja"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b033afaddfc41fe51f28b60"
+  },
+  "id": "wheat_allergy",
+  "name": "Alergia a trigo",
+  "related_terms": [
+    "alergia a trigo",
+    "alergia ao trigo",
+    "alérgico a trigo",
+    "alérgica a trigo",
+    "alérgico ao trigo",
+    "alérgica ao trigo",
+    "sem trigo",
+    "sem farinha de trigo",
+    "livre de trigo"
+  ]
+}]

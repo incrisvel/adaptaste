@@ -1,0 +1,2783 @@
+[{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2475"
+  },
+  "id": "0x94df1975c038b80f:0",
+  "name": "Âme Gastronomia Funcional",
+  "google_maps_url": "https://maps.app.goo.gl/kFWgb3oqFvu5L9Xy5",
+  "address": "R. XV de Novembro, 1231 - Sl 01 - Centro, Blumenau - SC, 89010-003",
+  "rating": 4.7,
+  "google_maps_description": "Restaurante tranquilo com opções saudáveis veganas e sem glúten.",
+  "gemini_summary": "Os frequentadores dizem que a comida do restaurante é fresca e saborosa, incluindo uma grande variedade de opções saudáveis, sem glúten e sem lactose, além de pratos vegetarianos e veganos. Eles também destacam o ambiente bonito, limpo e convidativo, descrevendo-o como aconchegante e agradável. Os clientes mencionam o excelente serviço e a equipe atenciosa e bem preparada.",
+  "tripadvisor_description": "Nossas preparações levam ingredientes, sempre que possível, orgânicos e livres de substâncias com potencial alergênico e inflamatório como glúten, leite, soja não-fermentada; ou ainda enzimas e adoçantes artificiais, corantes e conservantes. Além disso adicionando superfoods, conseguimos agregar ainda mais nutrientes. A forma de cocção de tudo também é pensada no aproveitamento máximo dos nutrientes de cada preparação. Pra você comer, alimentando seu corpo e sua alma, suspirando com todo sabor que nossa gastronomia vai te proporcionar. Fazemos comida simples e saborosa, com sabores construídos e técnicas corretas de preparo. Sem culpa, sem exclusão e com muito amor.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/53/2e/08/buffet-no-almoco-de-segunda.jpg?w=900&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.917837564882905,
+      -49.067633260779786
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "19:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "19:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "19:00"
+    ],
+    "thursday": [
+      "11:00",
+      "19:00"
+    ],
+    "friday": [
+      "11:00",
+      "19:00"
+    ],
+    "saturday": [
+      "11:00",
+      "19:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "restaurante tranquilo opção saudável vegana sem glúten preparação levar ingrediente sempre possível orgânico livre substância potencial alergênico inflamatório glúten leite soja ainda enzima adoçante artificial corante conservante além de isso adicionar superfoods conseguir agregar ainda nutriente forma cocção tudo pensar aproveitamento grande nutriente cada preparação pra comer alimentar corpo alma suspirar todo sabor gastronomir ir proporcionar fazemos comida simples saboroso sabor construir técnica correto preparo sem culpa sem exclusão muito amor frequentador dizer comida restaurante fresco saboroso incluir grande variedade opção saudável sem glúten sem lactose além prato vegetariano vegano destacar ambiente bonito limpo convidativo aconchegante agradável cliente mencionar excelente serviço equipe atencioso bem preparado"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2476"
+  },
+  "id": "0x94df192d88bb4431:0",
+  "name": "Âme Gastronomia Funcional",
+  "google_maps_url": "https://maps.app.goo.gl/HeRiTjPhrcoPA1pz9",
+  "address": "R. Mal. Deodoro, 555 - Velha, Blumenau - SC, 89036-300",
+  "rating": 4.7,
+  "google_maps_description": "Restaurante tranquilo com opções saudáveis veganas e sem glúten.",
+  "gemini_summary": "Os frequentadores dizem que a comida deliciosa e saudável deste restaurante, com muitas opções sem glúten, sem lactose e veganas, incluindo pães e sobremesas saborosos. Eles também destacam o ambiente agradável, organizado e limpo, além da equipe atenciosa e prestativa. Os clientes mencionam os preços justos pela qualidade das refeições e o conveniente estacionamento no local.",
+  "tripadvisor_description": "Nossas preparações levam ingredientes, sempre que possível, orgânicos e livres de substâncias com potencial alergênico e inflamatório como glúten, leite, soja não-fermentada; ou ainda enzimas e adoçantes artificiais, corantes e conservantes. Além disso adicionando superfoods, conseguimos agregar ainda mais nutrientes. A forma de cocção de tudo também é pensada no aproveitamento máximo dos nutrientes de cada preparação. Pra você comer, alimentando seu corpo e sua alma, suspirando com todo sabor que nossa gastronomia vai te proporcionar. Fazemos comida simples e saborosa, com sabores construídos e técnicas corretas de preparo. Sem culpa, sem exclusão e com muito amor.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/ac/05/ef/photo0jpg.jpg?w=700&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.913986919184413,
+      -49.09191424883928
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "22:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "22:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "22:00"
+    ],
+    "thursday": [
+      "11:00",
+      "22:00"
+    ],
+    "friday": [
+      "11:00",
+      "22:00"
+    ],
+    "saturday": [
+      "11:00",
+      "22:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "restaurante tranquilo opção saudável vegana sem glúten preparação levar ingrediente sempre possível orgânico livre substância potencial alergênico inflamatório glúten leite soja ainda enzima adoçante artificial corante conservante além de isso adicionar superfoods conseguir agregar ainda nutriente forma cocção tudo pensar aproveitamento grande nutriente cada preparação pra comer alimentar corpo alma suspirar todo sabor gastronomir ir proporcionar fazemos comida simples saboroso sabor construir técnica correto preparo sem culpa sem exclusão muito amor frequentador dizer comida delicioso saudável de este restaurante muito opção sem glúten sem lactose vegano incluir pão sobremesa saboroso destacar ambiente agradável organizar limpo além equipe atencioso prestativo cliente mencionar preço justo qualidade refeição conveniente estacionamento local"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2477"
+  },
+  "id": "0x94df19f03cf0d20f:0",
+  "name": "Inpot - Blumenau (Shopping H)",
+  "google_maps_url": "https://maps.app.goo.gl/rX5jkqTDDX3hJTau9",
+  "address": "Anexo Shopping H - R. Curt Hering, 154 - Sl 2 - Centro, Blumenau - SC, 89010-030",
+  "rating": 3.9,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://inpot.com.br/wp-content/uploads/2025/02/FOTOS-LOJAS-BLUMENAU_1.jpg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.920922162188575,
+      -49.06440935226988
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "23:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "23:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "23:00"
+    ],
+    "thursday": [
+      "11:00",
+      "23:00"
+    ],
+    "friday": [
+      "11:00",
+      "23:00"
+    ],
+    "saturday": [
+      "11:00",
+      "23:00"
+    ],
+    "sunday": [
+      "10:00",
+      "22:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2478"
+  },
+  "id": "0x94df1f251651c9e7:0",
+  "name": "Paprikka Culinária Saudável",
+  "google_maps_url": "https://maps.app.goo.gl/bmPKqJ24bTH347hN6",
+  "address": "R. Humberto de Campos, 1091 - sala 03 - Velha, Blumenau - SC, 89036-050",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeIcuuZk-9QQzAHb8C5BrfPEsn26DI2p64P0YC5rt4t-SIKUOmTbhawdpZnyp-3HmOdNdoDpUdp4OLlVNfZqB3rqaMi9y4KjT_gWJYl1WN6nvri1S7aa77_2HMvOCn_FVkampL3gmXWhTP=s1360-w1360-h1020",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.915729609130313,
+      -49.09053820618127
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "08:00",
+      "18:00"
+    ],
+    "tuesday": [
+      "08:00",
+      "18:00"
+    ],
+    "wednesday": [
+      "08:00",
+      "18:00"
+    ],
+    "thursday": [
+      "08:00",
+      "18:00"
+    ],
+    "friday": [
+      "08:00",
+      "18:00"
+    ],
+    "saturday": [
+      "08:00",
+      "12:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2479"
+  },
+  "id": "0x94df18eac4b2643d:0",
+  "name": "Vegecetera",
+  "google_maps_url": "https://maps.app.goo.gl/mMkfUXkKQZDUpaiE6",
+  "address": "R. Ângelo Dias, 45 - Centro, Blumenau - SC, 89010-020",
+  "rating": 4.9,
+  "google_maps_description": "Especializada em comida vegana, a casa serve salgados, lanches, doces e refeições em espaço simples familiar.",
+  "gemini_summary": "Os frequentadores dizem que o saboroso buffet vegano deste restaurante é excelente, incluindo uma variedade de pratos quentes, salgados e bolos. Eles também destacam o excelente custo-benefício, com opções de preço para buffet livre ou por quilo. Os clientes mencionam a equipe simpática e atenciosa, que cria uma experiência gastronômica agradável.",
+  "tripadvisor_description": "Vegan snackbar in downtown Blumenau, inside Angelo Dias gallery. Serves lunch with a different menu everyday. Cakes, desserts, coxinha de jaca, pão com bolinho, vegan sauce and mayo available. English and German spoken. Has take away frozen goods, special orders are also accepted. Est. Mar 2017. Open Mon-Fri 9:00am-6:00pm, Sat 10:00am-2:00pm.",
+  "image_url": "https://images.happycow.net/venues/1024/88/06/hcmp88067_286894.jpeg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.922119332587805,
+      -49.06241063624282
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "18:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "18:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "22:00"
+    ],
+    "thursday": [
+      "11:00",
+      "22:00"
+    ],
+    "friday": [
+      "11:00",
+      "22:00"
+    ],
+    "saturday": [
+      "10:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "especializar comida vegano casa servir salgado lanche doce refeição espaço simples familiar vegan snackbar in downtown blumenau inside angelo dia Gallery serve lunch With Different menu everyday cakes desserts Coxinha jaco pão bolinho vegan sauce and mayo available english and german spoken has Take away frozen goods Special orders are also Accepted est Mar Open sat frequentador dizer saboroso buffet vegano de este restaurante excelente incluir variedade prato quente salgar bolo destacar excelente opção preço buffetr livre quilo cliente mencionar equipe simpático atencioso cria experiência gastronômico agradável"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e247a"
+  },
+  "id": "0x94df1ece1bfad0c7:0",
+  "name": "Green Life - Real Food",
+  "google_maps_url": "https://maps.app.goo.gl/CZMRbXeyhwZKsMcv5",
+  "address": "R. Benjamin Constant, 2767 - Vila Nova, Blumenau - SC, 89035-100",
+  "rating": 4.8,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que as saladas, wraps e sucos naturais deste restaurante são deliciosos e refrescantes, com muitas opções para personalizar os pedidos. Eles também destacam o ambiente agradável e o serviço rápido e atencioso.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/70/f7/53/fachada-a-noite.jpg?w=2000&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.90556234185092,
+      -49.09212719604163
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "22:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "22:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "22:00"
+    ],
+    "thursday": [
+      "11:00",
+      "22:00"
+    ],
+    "friday": [
+      "11:00",
+      "22:00"
+    ],
+    "saturday": [
+      "11:00",
+      "16:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer salada wraps suco natural de este restaurante delicioso refrescante muito opção personalizar pedido destacar ambiente agradável serviço rápido atencioso"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e247b"
+  },
+  "id": "0x94df1956fa84d84f:0",
+  "name": "Restaurante Vegetariano/Vegano - Bodhilyn",
+  "google_maps_url": "https://maps.app.goo.gl/TTroHaAAnCqxaHHFA",
+  "address": "R. São Joaquim, 153 - Centro, Blumenau - SC, 89012-420",
+  "rating": 4.9,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que a culinária oriental vegetariana e vegana de alta qualidade deste restaurante é saborosa, destacando a grande variedade de opções disponíveis no buffet. Apreciam também os preços acessíveis e o ambiente tranquilo e aconchegante. Os clientes mencionam o excelente atendimento e a sobremesa e o chá de cortesia.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/76/e1/c0/buffet-por-kilo-e-livre.jpg?w=1400&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91324567747061,
+      -49.07637291577638
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "11:30",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:30",
+      "14:00"
+    ],
+    "thursday": [
+      "11:30",
+      "14:00"
+    ],
+    "friday": [
+      "11:30",
+      "14:00"
+    ],
+    "saturday": [
+      "11:30",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "frequentador dizer culinária oriental vegetariano veganar alto qualidade de este restaurante saboroso destacar grande variedade opção disponível buffet aprecer preço acessível ambiente tranquilo aconchegante cliente mencionar excelente atendimento sobremês chá cortesio"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e247c"
+  },
+  "id": "0x94df1fc9d2166bf1:0",
+  "name": "E pronto! - Sem Glúten e Proteico",
+  "google_maps_url": "https://maps.app.goo.gl/NrjDyHUqPpK7xJ869",
+  "address": "R. Alm. Barroso, 777 - Vila Nova, Blumenau - SC, 89035-402",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que a comida deliciosa e saudável deste café tem muitas opções sem glúten e sem lactose, incluindo pizzas e sobremesas. Eles também destacam o ambiente acolhedor e limpo, junto com a equipe atenciosa e prestativa.",
+  "tripadvisor_description": "",
+  "image_url": "https://d2kihw5e8drjh5.cloudfront.net/eyJidWNrZXQiOiJ1dGEtaW1hZ2VzIiwia2V5IjoicGxhY2VfaW1nL3hHRGFaQzVJVHlLNWpUWElubXlDQXciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjY0MCwiaGVpZ2h0Ijo2NDAsImZpdCI6Imluc2lkZSJ9LCJyb3RhdGUiOm51bGwsInRvRm9ybWF0IjogIndlYnAifX0=",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.900183184280717,
+      -49.08806344311247
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "09:00",
+      "19:00"
+    ],
+    "tuesday": [
+      "09:00",
+      "19:00"
+    ],
+    "wednesday": [
+      "09:00",
+      "19:00"
+    ],
+    "thursday": [
+      "09:00",
+      "19:00"
+    ],
+    "friday": [
+      "09:00",
+      "19:00"
+    ],
+    "saturday": [
+      "10:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer comida delicioso saudável de este café muito opção sem glúten sem lactose incluir pizza sobremeso destacar ambiente acolhedor limpo junto equipe atencioso prestativa"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e247d"
+  },
+  "id": "0x6b0a883715bb4c6b:0",
+  "name": "Home Food Fit",
+  "google_maps_url": "https://maps.app.goo.gl/q65CeprvufPj36Zm9",
+  "address": "R. João Pessoa, 2 - Centro, Blumenau - SC, 89012-473",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR63ZMcEg3g96e_lNjgioRgcrM-VVyh48I6io8AdIauflpyKiVA4ou9P8E&s=10",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.914487746498047,
+      -49.07679382815525
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "07:00",
+      "21:00"
+    ],
+    "tuesday": [
+      "07:00",
+      "21:00"
+    ],
+    "wednesday": [
+      "07:00",
+      "21:00"
+    ],
+    "thursday": [
+      "07:00",
+      "21:00"
+    ],
+    "friday": [
+      "07:00",
+      "21:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e247e"
+  },
+  "id": "0x94df19733e66ed3f:0",
+  "name": "Quiero Café",
+  "google_maps_url": "https://maps.app.goo.gl/7Zgo9FCDpPSGnbZh9",
+  "address": "Alameda Rio Branco, 109 - Centro, Blumenau - SC, 89010-300",
+  "rating": 4.7,
+  "google_maps_description": "Rede de restaurantes com guloseimas congeladas, café da manhã, almoço, jantar e happy hour em um ambiente aconchegante.",
+  "gemini_summary": "Os frequentadores dizem que a comida deliciosa deste café, incluindo ovos cremosos e cafés especiais, é excelente. Apreciam a ampla variedade de opções no cardápio, incluindo escolhas veganas. Mencionam também o ambiente aconchegante e agradável, juntamente com os preços justos. Os clientes destacam a equipe atenciosa e amigável, ressaltando o serviço rápido e os pedidos bem preparados.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/cb/37/95/restaurante.jpg?w=1400&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.923295896080564,
+      -49.06050293995904
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "08:30",
+      "22:00"
+    ],
+    "tuesday": [
+      "08:30",
+      "22:00"
+    ],
+    "wednesday": [
+      "08:30",
+      "22:00"
+    ],
+    "thursday": [
+      "08:30",
+      "22:00"
+    ],
+    "friday": [
+      "08:30",
+      "22:00"
+    ],
+    "saturday": [
+      "09:00",
+      "22:00"
+    ],
+    "sunday": [
+      "10:00",
+      "21:00"
+    ]
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "rede restaurante guloseima congelar café manhã almoço jantar happy hour ambiente aconchegante frequentador dizer comida delicioso de este café incluir ovo cremoso café especial excelente aprecer amplo variedade opção cardápio incluir escolha vegano mencionar ambiente aconchegante agradável juntamente preço justo cliente destacar equipe atencioso amigável ressaltar serviço rápido pedido bem preparar"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e247f"
+  },
+  "id": "0x94df1f0860524b59:0",
+  "name": "Nutri Valeska - Comida Saudável Congelada",
+  "google_maps_url": "https://maps.app.goo.gl/S8MCcSB4e7jhDw6r8",
+  "address": "R. Apolônia Von Buettner, 503 - Água Verde, Blumenau - SC, 89037-020",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://nutrivaleska.com.br/assets/images/img-espaguete-integral.webp",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.906994403238997,
+      -49.09685151403979
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "08:00",
+      "18:00"
+    ],
+    "tuesday": [
+      "08:00",
+      "18:00"
+    ],
+    "wednesday": [
+      "08:00",
+      "18:00"
+    ],
+    "thursday": [
+      "08:00",
+      "17:00"
+    ],
+    "friday": [
+      "08:00",
+      "16:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2480"
+  },
+  "id": "0x94df1f518c8de593:0",
+  "name": "Benedere Comida de Verdade",
+  "google_maps_url": "https://maps.app.goo.gl/eRDuTSoTNS71ZvE47",
+  "address": "R. Benjamin Constant, 2863 - sala 01 - térreo - Vila Nova, Blumenau - SC, 89035-100",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq8Dxh7EAkJNsCivM1tLjCq-7T3l87WxsMJ7pHuqLCNw&s=10",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.90597969307283,
+      -49.09130688443272
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "09:00",
+      "17:00"
+    ],
+    "tuesday": [
+      "09:00",
+      "17:00"
+    ],
+    "wednesday": [
+      "09:00",
+      "17:00"
+    ],
+    "thursday": [
+      "09:00",
+      "17:00"
+    ],
+    "friday": [
+      "09:00",
+      "17:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2481"
+  },
+  "id": "0x94df1f50825b7bf7:0",
+  "name": "Mais Leve Gastronomia Saudável",
+  "google_maps_url": "https://maps.app.goo.gl/BkHsGsnHEMPWj9gJ7",
+  "address": "R. Divinópolis, 241 - Velha Central, Blumenau - SC, 89040-400",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://instagram.fnvt11-1.fna.fbcdn.net/v/t51.75761-15/469282635_18147008134356508_5737337054799276329_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzUxOTk1OTY0MTU4MDkzNzYzMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Cd2Nz3cqPtIQ7kNvwH6yoFy&_nc_oc=Adp_KPoDLubFtJRbu7eUVnjEux6kaTj1NuepzwighOmHqoFxNr3OMtYuC1osT6x8Jws4fcWWGD2l1WjQ3b4QHXr_&_nc_zt=23&_nc_ht=instagram.fnvt11-1.fna&_nc_gid=qfsCBplX9QCjxUEVvGjPdg&_nc_ss=7b689&oh=00_AQSMMd8p5ETVMkvuhTQUXAXCMl203_mBLjkoYurSfP0gow&oe=6AFC1EB6",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.920135317718383,
+      -49.11989410892183
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "09:00",
+      "17:00"
+    ],
+    "tuesday": [
+      "09:00",
+      "17:00"
+    ],
+    "wednesday": [
+      "09:00",
+      "17:00"
+    ],
+    "thursday": [
+      "09:00",
+      "17:00"
+    ],
+    "friday": [
+      "09:00",
+      "17:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2482"
+  },
+  "id": "0x94df1f862d7e60e7:0",
+  "name": "Salvador Cozinha | Do Brunch ao Happy Hour",
+  "google_maps_url": "https://maps.app.goo.gl/t98jV5Ke8fS7KxtQ7",
+  "address": "R. Hans Lorenz, 67 - Salto, Blumenau - SC, 89030-450",
+  "rating": 4.7,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que a comida deste restaurante é deliciosa e bem-feita, com muitas opções, incluindo pratos veganos. Apreciam o ambiente bonito, aconchegante e tranquilo. Mencionam também a equipe atenciosa e os preços justos pela qualidade e quantidade da comida.",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.fbnu9-1.fna.fbcdn.net/v/t51.82787-15/801786232_18083777321704932_2123943330336572240_n.jpg?stp=dst-jpegr_tt6&cstp=mx3072x4096&ctp=s3072x4096&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=S3Eweg1_TtAQ7kNvwHSd_l6&_nc_oc=Adpui4xHTnsl4e93U2HGmq7ewrYzF1YTb7faV_a5CS0WjlmByyGOk7KZeP2KHqcbukqJnZUD-1yE6AOdOapUQ0AJ&_nc_zt=23&se=-1&_nc_ht=scontent.fbnu9-1.fna&_nc_gid=7wyvyKQ15tLqQ0OfZlzVMQ&_nc_ss=7b289&oh=00_AQSXRdjqoN4fBMbICZNVpag0GeH4NdW4a8K-qCz2rA8wNA&oe=6AFC20FE",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.885308454793662,
+      -49.08840765362556
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "11:00",
+      "20:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "20:00"
+    ],
+    "thursday": [
+      "11:00",
+      "22:00"
+    ],
+    "friday": [
+      "11:00",
+      "22:00"
+    ],
+    "saturday": [
+      "09:00",
+      "17:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer comida de este restaurante deliciosar muito opção incluir prato vegano aprecer ambiente bonito aconchegante tranquilo mencionar equipe atencioso preço justo qualidade quantidade comer"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2483"
+  },
+  "id": "0x94df3b76767a0235:0",
+  "name": "300 Natural Food - Marmitas Congeladas",
+  "google_maps_url": "https://maps.app.goo.gl/veuwhCJem8HTNnH26",
+  "address": "",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "As pessoas dizem que essas marmitas oferecem comida deliciosa e saborosa com gosto caseiro e uma grande variedade de opções. Elas também destacam a praticidade e a conveniência para as rotinas diárias, tornando a alimentação saudável mais fácil. Outras pessoas mencionam o excelente atendimento, a entrega rápida e a embalagem cuidadosa.",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.cdninstagram.com/v/t51.82787-15/879813463_18108749222571261_4013489160377692573_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Yd5I1n-Cmx4Q7kNvwF9IZ-6&_nc_oc=AdrT9a37K7HUOoLrjGtgpZldEHgSGG84ZZpJzGcqQeJSpm2w_RWJs2E7VaCB0zYU9ekViSEkWgdVrDVy6O27QOKt&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PpeKbFlq-ERfoWMfFX-4IA&_nc_ss=7b689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQzt0en46-zGBnd4IQrzwXkwT-HhYwGFyzuuMM2MvN7QQ&oe=6AFC373B",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": []
+  },
+  "opening_hours": {
+    "monday": [
+      "00:00",
+      "00:00"
+    ],
+    "tuesday": [
+      "00:00",
+      "00:00"
+    ],
+    "wednesday": [
+      "00:00",
+      "00:00"
+    ],
+    "thursday": [
+      "00:00",
+      "00:00"
+    ],
+    "friday": [
+      "00:00",
+      "00:00"
+    ],
+    "saturday": [
+      "00:00",
+      "00:00"
+    ],
+    "sunday": [
+      "00:00",
+      "00:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "pessoa dizer marmita oferecer comida delicioso saboroso gosto caseiro grande variedade opção destacar praticidade conveniênciar rotina diária tornar alimentação saudável fácil outro pessoa mencionar excelente atendimento entregar rápido embalagem cuidadoso"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2484"
+  },
+  "id": "0x94df1f216f80898f:0",
+  "name": "Elô Gastronomia - Restaurante",
+  "google_maps_url": "https://maps.app.goo.gl/g8eD9RawazUvtD5e6",
+  "address": "R. Benjamin Constant, 2597 - Vila Nova, Blumenau - SC, 89035-100",
+  "rating": 4.5,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que o delicioso e variado buffet deste restaurante, que inclui saladas frescas, diversos pratos principais e um popular buffet de sopas à noite, é excelente. Apreciam também o ambiente agradável e limpo, além da equipe atenciosa. Algumas avaliações mencionam que pode haver apenas um caixa disponível.",
+  "tripadvisor_description": "",
+  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDRk8YZjFPGXxt-C6jy94a9UjCZVIY-X8ILdrjuP8CAg&s",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.90400152400979,
+      -49.09278005444978
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "12:00",
+      "18:00",
+      "18:00",
+      "21:30"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "21:30"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "21:30"
+    ],
+    "thursday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "21:30"
+    ],
+    "friday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "21:30"
+    ],
+    "saturday": [
+      "11:00",
+      "14:30"
+    ],
+    "sunday": [
+      "11:00",
+      "14:30"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer delicioso variado buffetr de este restaurante incluir salada fresco diverso prato principal popular buffet sopas noite excelente aprecer ambiente agradável limpar além equipe atencioso algum avaliação mencionar poder apenas caixa disponível"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2485"
+  },
+  "id": "0x94df1f9215f00d9f:0",
+  "name": "Veggie Foods • Restaurante Vegano",
+  "google_maps_url": "https://maps.app.goo.gl/NXaRcjdzrvnGCfBg6",
+  "address": "R. Dr. Paulo Aldinger, 111 - Escola Agrícola, Blumenau - SC, 89031-000",
+  "rating": 4.8,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://images.happycow.net/venues/1024/19/59/hcmp195959_841000.jpeg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.891278613881354,
+      -49.0968924645721
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [
+      "19:00",
+      "23:00"
+    ],
+    "thursday": [
+      "19:00",
+      "23:00"
+    ],
+    "friday": [
+      "19:00",
+      "23:00"
+    ],
+    "saturday": [
+      "18:00",
+      "22:00"
+    ],
+    "sunday": [
+      "18:00",
+      "22:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2486"
+  },
+  "id": "0x94df19b2d690a229:0",
+  "name": "Marmita Blumenau",
+  "google_maps_url": "https://maps.app.goo.gl/YJaKpJKzV5SsAicm8",
+  "address": "R. João Pessoa, 60 - Centro, Blumenau - SC, 89012-473",
+  "rating": 4.9,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que a comida caseira deste restaurante é deliciosa, fresca e bem temperada, com muitos destacando as porções generosas e equilibradas. Mencionam também os preços razoáveis e o serviço de entrega rápido e pontual. Os clientes apreciam a equipe atenciosa e amigável, ressaltando sua excelente comunicação e resolução eficiente de problemas.",
+  "tripadvisor_description": "",
+  "image_url": "https://images.brendi.com.br/optimized/9300a4f2ce74c6e0ec99e08136dbd24f",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91432581647059,
+      -49.07578599491508
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "10:30",
+      "14:00"
+    ],
+    "tuesday": [
+      "10:30",
+      "14:00"
+    ],
+    "wednesday": [
+      "10:30",
+      "14:00"
+    ],
+    "thursday": [
+      "10:30",
+      "14:00"
+    ],
+    "friday": [
+      "10:30",
+      "14:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "frequentador dizer comida caseiro de este restaurante delicioso fresca bem temperar muito destacar porção generoso equilibrar mencionar preço razoável serviço entregar rápido pontual cliente aprecer equipe atencioso amigável ressaltar excelente comunicação resolução eficiente problema"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2487"
+  },
+  "id": "0x94df1faf33d74b45:0",
+  "name": "Leves Protein Coffee - Cafeteria Saudável",
+  "google_maps_url": "https://maps.app.goo.gl/4GZn4jycGPzvPjht7",
+  "address": "Av. Lisboa, 274 - Itoupava Norte, Blumenau - SC, 89052-600",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "As pessoas dizem que este café oferece opções de comida deliciosas e saudáveis, incluindo pizzas sem glúten, donuts proteicos e chás funcionais. Elas também destacam a atmosfera acolhedora e confortável, juntamente com a equipe atenciosa e amigável.",
+  "tripadvisor_description": "",
+  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ0aUvIYDacClLrQT01Lmxenlt25vuPgXrguqTWaNf8g&s=10",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.885392238332987,
+      -49.08092476734155
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "09:00",
+      "19:00"
+    ],
+    "tuesday": [
+      "09:00",
+      "19:00"
+    ],
+    "wednesday": [
+      "09:00",
+      "19:00"
+    ],
+    "thursday": [
+      "09:00",
+      "19:00"
+    ],
+    "friday": [
+      "09:00",
+      "19:00"
+    ],
+    "saturday": [
+      "10:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "pessoa dizer café oferecer opção comer delicioso saudável incluir pizza sem glúten donuts proteico chásr funcional destacar atmosfer acolhedor confortável juntamente equipe atencioso amigável"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2488"
+  },
+  "id": "0x94df193e80108ebd:0",
+  "name": "NOSSA Cozinha e Bar",
+  "google_maps_url": "https://maps.app.goo.gl/9HZckdrcsrzuaVpT7",
+  "address": "R. João Pessoa, 1377 - Velha, Blumenau - SC, 89036-002",
+  "rating": 4.7,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que o menu do restaurante é delicioso e variado, com muitos destacando os pratos bem-preparados, como bobó de camarão e Pirarucu às Natas. Mencionam também o ambiente bonito, acolhedor e agradável, que é adequado tanto para refeições do dia a dia quanto para ocasiões especiais. Apreciam o serviço excelente e atencioso, juntamente com os preços justos pela qualidade e experiência.",
+  "tripadvisor_description": "“Tudo aqui já foi um sonho” é a frase que estampa uma das paredes do NOSSA, um local idealizado para ser acolhedor, divertido e surpreendente. Imagine uma cozinha que reúne técnicas e ingredientes de cada lugar do mundo. Adicione à receita uma carta de drinks bacanuda + adega climatizada e distribua tudo entre uma equipe talentosa e treinada para fazer você viajar o mundo sem sair de Blumenau. Essa é a nossa Cozinha Cosmopolita.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/51/67/54/caption.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.918371510324192,
+      -49.08699439694509
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "11:00",
+      "15:00",
+      "18:30",
+      "23:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "15:00",
+      "18:30",
+      "23:00"
+    ],
+    "thursday": [
+      "11:00",
+      "15:00",
+      "18:30",
+      "23:00"
+    ],
+    "friday": [
+      "11:00",
+      "15:00",
+      "18:30",
+      "23:00"
+    ],
+    "saturday": [
+      "11:00",
+      "15:00",
+      "18:30",
+      "23:00"
+    ],
+    "sunday": [
+      "11:00",
+      "15:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "tudo aqui sonho frase estampa parede local idealizar acolhedor divertido surpreendente imagine cozinha reunir técnica ingrediente cada lugar mundo adicione receitar carto drinks bacanuda adegar climatizar distribua tudo equipe talentoso treinar fazer viajar mundo sem sair blumenau cozinho cosmopolita frequentador dizer menu restaurante delicioso variar muito destacar prato bobó camar pirarucu nato mencionar ambiente bonito acolhedor agradável adequado tanto refeição dia dia quanto ocasião especial aprecer serviço excelente atencioso juntamente preço justo qualidade experiênciar"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2489"
+  },
+  "id": "0x94df192b1e932219:0",
+  "name": "BERLIM RESTAURANTE - Velha",
+  "google_maps_url": "https://maps.app.goo.gl/Q5xgSTdYgBAuFwc47",
+  "address": "R. João Pessoa, 2380 - Velha, Blumenau - SC, 89036-002",
+  "rating": 4.8,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que o buffet variado e saboroso deste restaurante, que inclui saladas, pratos salgados, carnes e sobremesas deliciosas, é excelente. Eles também destacam o ambiente moderno e agradável, juntamente com os preços acessíveis. Os visitantes mencionam o estacionamento conveniente e amplo no local, bem como a equipe simpática e educada.",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.cdninstagram.com/v/t39.30808-6/777854198_122363446604002809_3368497459459471715_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q4ZI2ynTZMEQ7kNvwE4vBa7&_nc_oc=AdogQnbDFYh_98AfdrJZkfgalU9hVjTq6ZJ6F5UZLBa3wW9lzNfEN1onP1VfDGGMGKOWBXUbFENzXh5KRCb5HD7A&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=INq-DFX2G1zdt8ix6K5Dkg&_nc_ss=7b689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQSf9ICFqzCKz8ctPsToH0wGmXfAdDSKKJIcSs8xcPayoA&oe=6AFC49B0",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.919390471738858,
+      -49.09551021946727
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:00"
+    ],
+    "saturday": [
+      "11:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "frequentador dizer buffet variado saboroso de este restaurante incluir salada prato salgado carne sobremeso deliciosa excelente destacar ambiente moderno agradável juntamente preço acessível visitante mencionar estacionamento conveniente amplo local bem equipe simpático educar"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e248a"
+  },
+  "id": "0x94df1f7c5b8faea3:0",
+  "name": "Chef Beth Ribeiro",
+  "google_maps_url": "https://maps.app.goo.gl/HRxdRYa2zEwfQy76A",
+  "address": "R. São Paulo, 2423 - Victor Konder, Blumenau - SC, 89030-000",
+  "rating": 4.7,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfm7Yt7CMUAGhCrVZgXl0CsHPPzkPyXeV70h4r6fkTCzIkI1sCcwWpIvBMEAEcoJvW4_mQs5Kx9v7GqSX6ADFWxo0bO5gvBdIOPcccZzjazuIGrpduVqVnmq5tJ_AfGW3V4-Vcg=w215-h280-p-k-no",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.896823100897894,
+      -49.07943858727133
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "08:00",
+      "18:00"
+    ],
+    "tuesday": [
+      "08:00",
+      "18:00"
+    ],
+    "wednesday": [
+      "08:00",
+      "18:00"
+    ],
+    "thursday": [
+      "08:00",
+      "18:00"
+    ],
+    "friday": [
+      "08:00",
+      "18:00"
+    ],
+    "saturday": [
+      "08:00",
+      "18:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e248b"
+  },
+  "id": "0x94df1fccc0cdf215:0",
+  "name": "Tasty",
+  "google_maps_url": "https://maps.app.goo.gl/hpf2rPTQpzu4tMGw5",
+  "address": "R. Gen. Osório, 1209 - Velha, Blumenau - SC, 89041-001",
+  "rating": 4.8,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "O Tasty restaurante tem o menu inspirado na cozinha de casa, aquela que nossas mães e avós faziam..... Arroz de forno da tia, o bolo da vovó, o almoço de domingo na casa da mãe. Tem coisa mais gostosa do que esse tipo de afeto, que nos chega quase como um abraço.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/ad/fa/3a/buffet.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91628427592512,
+      -49.10865719577441
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:30"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:30"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:30"
+    ],
+    "thursday": [
+      "11:00",
+      "14:30"
+    ],
+    "friday": [
+      "11:00",
+      "14:30"
+    ],
+    "saturday": [
+      "11:30",
+      "14:30"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "tasty restaurante menu inspirar cozinha casa mães avós fazer arroz forno tir bolo vovó almoço domingo casa mãe coisa gostoso tipo afeto chegar quase abraço"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e248c"
+  },
+  "id": "0x94df19433a094167:0",
+  "name": "Nutri Lounge Jardim Blumenau",
+  "google_maps_url": "https://maps.app.goo.gl/CNvke6JH6rUwpsJp6",
+  "address": "R. Amazonas, 1869 - Garcia, Blumenau - SC, 89021-000",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyIzbmWQa_YBeVioRLG2X9iQ9WgI502jSE1ygbtHN33nj6ZYSyzY9Olqg&s=10",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.937239876296122,
+      -49.06476467882876
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e248d"
+  },
+  "id": "0x94df19ff50ee1673:0",
+  "name": "Mailde Bistrô",
+  "google_maps_url": "https://maps.app.goo.gl/pqmegwVL1CgQN89k7",
+  "address": "R. Curt Hering, 298 - Centro, Blumenau - SC, 89010-030",
+  "rating": 4.7,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que a comida deste restaurante é deliciosa e saborosa, com muitos destacando as opções de massas, o Greek Bowl e o menu executivo de almoço. Eles também mencionam frequentemente a atmosfera bonita, aconchegante e convidativa, juntamente com o serviço excelente e atencioso.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/bc/8d/4b/caption.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.92063728627953,
+      -49.065830770714655
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "23:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "23:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "23:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:30",
+      "18:00",
+      "23:00"
+    ],
+    "friday": [
+      "11:00",
+      "15:00",
+      "18:00",
+      "23:00"
+    ],
+    "saturday": [
+      "11:00",
+      "15:00",
+      "18':00",
+      "00:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer comida de este restaurante delicioso saboroso muito destacar opção masso greek bowl menu Executivo almoço mencionar frequentemente atmosfer bonito aconchegante convidativo juntamente serviço excelente atencioso"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e248e"
+  },
+  "id": "0x94df1f282b823f9d:0",
+  "name": "Vegan dog • Dogueria Vegana • Blumenau",
+  "google_maps_url": "https://maps.app.goo.gl/hhPtaAL1rwktYWW59",
+  "address": "Anexo ao veggie foods - R. Dr. Paulo Aldinger, 111 - Escola Agrícola, Blumenau - SC, 89031-690",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://esa-cdn.cardapio.menu/storage/media/company_gallery/133980231/conversions/contribution_gallery.jpg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.891671624110895,
+      -49.09726242959479
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [
+      "19:00",
+      "23:30"
+    ],
+    "thursday": [
+      "19:00",
+      "23:30"
+    ],
+    "friday": [
+      "19:00",
+      "23:30"
+    ],
+    "saturday": [
+      "19:00",
+      "23:30"
+    ],
+    "sunday": [
+      "19:00",
+      "23:30"
+    ]
+  },
+  "meal_categories": [
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e248f"
+  },
+  "id": "0x94df18c51a132009:0",
+  "name": "Restaurante Per Tutti",
+  "google_maps_url": "https://maps.app.goo.gl/LthVgaWL5xvqyi42A",
+  "address": "R. Dr. Amadeu da Luz, 40 - Centro, Blumenau - SC, 89010-160",
+  "rating": 4.7,
+  "google_maps_description": "Diversas saladas, além de carnes, pescados e pratos italianos, em espaço contemporâneo de dois andares.",
+  "gemini_summary": "Os frequentadores dizem que a comida excelente deste restaurante se destaca pela ampla variedade de opções de alta qualidade, incluindo pratos diversos e escolhas vegetarianas. Apreciam também o ambiente agradável, moderno e limpo, além do serviço atencioso e rápido. Os clientes valorizam os preços justos pela qualidade e quantidade, e alguns mencionam a inclusão de sobremesa e café.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/b6/f2/2b/restaurante-per-tutti.jpg?w=2000&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.915214000304974,
+      -49.06993702109449
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "10:45",
+      "14:15"
+    ],
+    "tuesday": [
+      "10:45",
+      "14:15"
+    ],
+    "wednesday": [
+      "10:45",
+      "14:15"
+    ],
+    "thursday": [
+      "10:45",
+      "14:15"
+    ],
+    "friday": [
+      "10:45",
+      "14:15"
+    ],
+    "saturday": [
+      "10:45",
+      "14:15"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "diversos salada além carne pescar prato italiano espaço contemporâneo dois andar frequentador dizer comida excelente de este restaurante destacar amplo variedade opção alto qualidade incluir prato diversos escolha vegetariano aprecer ambiente agradável moderno limpo além serviço atencioso rápidar cliente valorizar preço justo qualidade quantidade algum mencionar inclusão sobremês café"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2490"
+  },
+  "id": "0x94df18eb055b337f:0",
+  "name": "Sabor Imperial",
+  "google_maps_url": "https://maps.app.goo.gl/A2BDS6nfLccKQXDV7",
+  "address": "R. Ângelo Dias, 251 - Centro, Blumenau - SC, 89010-020",
+  "rating": 4.7,
+  "google_maps_description": "Gastronomia brasileira de pescados em pratos variados no self-service de opções seletas, em ambiente refinado.",
+  "gemini_summary": "Os frequentadores dizem que o maravilhoso buffet deste restaurante oferece uma grande variedade de opções de comida fresca e de alta qualidade, incluindo saladas, acompanhamentos e proteínas. Eles também destacam o ambiente agradável e o serviço eficiente. Os clientes mencionam o convênio de estacionamento com um estacionamento próximo.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/b8/fe/b5/restaurante-sabor-imperial.jpg?w=1400&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.923937279142372,
+      -49.06325992556202
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:00"
+    ],
+    "saturday": [
+      "11:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "gastronomia brasileiro pescar prato variar opção seleto ambiente refinar frequentador dizer maravilhoso buffet de este restaurante oferecer grande variedade opção comida fresco alto qualidade incluir salada acompanhamento proteína destacar ambiente agradável serviço eficiente cliente mencionar convênio estacionamento estacionamento próximo"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2491"
+  },
+  "id": "0x94df1f708192624b:0",
+  "name": "Norden Blumenau",
+  "google_maps_url": "https://maps.app.goo.gl/Si3SxHc7DePJW3J58",
+  "address": "R. Xavantina, 100 - Boa Vista, Blumenau - SC, 89030-002",
+  "rating": 4.8,
+  "google_maps_description": "",
+  "gemini_summary": "As pessoas dizem que este restaurante oferece uma culinária alemã deliciosa e autêntica, com porções generosas e uma ampla variedade de cervejas e chopes. Elas também destacam a atmosfera bonita, aconchegante e temática, frequentemente com música alemã ao vivo. Os frequentadores mencionam que a equipe oferece um serviço excelente e atencioso.",
+  "tripadvisor_description": "Complexo gastronômico e de experiências, em um belo casarão tombado de 1897. O maior e melhor Biergarten do Brasil!",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/a7/74/2a/caption.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.89968533256819,
+      -49.0755309496974
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "17:00",
+      "00:00"
+    ],
+    "tuesday": [
+      "17:00",
+      "00:00"
+    ],
+    "wednesday": [
+      "17:00",
+      "00:00"
+    ],
+    "thursday": [
+      "17:00",
+      "00:00"
+    ],
+    "friday": [
+      "17:00",
+      "00:00"
+    ],
+    "saturday": [
+      "11:00",
+      "00:00"
+    ],
+    "sunday": [
+      "11:00",
+      "17:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "complexo gastronômico experiência belo casar tombar grande bom biergarten Brasil pessoa dizer restaurante oferecer culinário alemão delicioso autêntico porção generoso amplo variedade cervejas chope destacar atmosfer bonito aconchegante temático frequentemente música alemã vivo frequentador mencionar equipe oferecer serviço excelente atencioso"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2492"
+  },
+  "id": "0x94df192acbd036eb:0",
+  "name": "Saint Peter Restaurante",
+  "google_maps_url": "https://maps.app.goo.gl/fEJsoXeZ8cSmaUFh6",
+  "address": "R. Benjamin Constant, 2469 - Vila Nova, Blumenau - SC, 89035-100",
+  "rating": 4.8,
+  "google_maps_description": "Culinária fina do cotidiano no self-service com grelhados de carnes e pescados e mesa de sobremesas variadas.",
+  "gemini_summary": "Os frequentadores dizem que a comida maravilhosa e saborosa deste restaurante é excelente, especialmente o buffet variado com muitas opções de saladas e sobremesas. Apreciam também os preços justos, o ambiente aconchegante e o amplo estacionamento. Mencionam o serviço rápido e os banheiros bem cuidados.",
+  "tripadvisor_description": "",
+  "image_url": "https://img3.boatcdn.com/google/01KV2K9EGERQ6GCZ0FGE9BXRXP",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.904313728856543,
+      -49.093744105097144
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "11:00",
+      "14:30"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:30"
+    ],
+    "thursday": [
+      "11:00",
+      "14:30"
+    ],
+    "friday": [
+      "11:00",
+      "14:30"
+    ],
+    "saturday": [
+      "11:00",
+      "14:30"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "culinário fina cotidiano grelhado carne pescado mesa sobremeso variar frequentador dizer comida maravilhoso saboroso de este restaurante excelente especialmente buffetr variar muito opção salar sobremeso aprecer preço justo ambiente aconchegante amplo estacionamento mencionar serviço rápido banheiro bem cuidado"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2493"
+  },
+  "id": "0x94df198ab08528b1:0",
+  "name": "Oliv Restaurante",
+  "google_maps_url": "https://maps.app.goo.gl/Ar933eJCnktFeP5w9",
+  "address": "R. 7 de Setembro, 1455 - Centro, Blumenau - SC, 89010-207",
+  "rating": 4.9,
+  "google_maps_description": "Gastrobar com destaque aos bolinhos, queijo brie ao forno com geleia, risotos e decoração contemporânea.",
+  "gemini_summary": "Os frequentadores dizem que este restaurante oferece pratos saborosos e bem-preparados, com destaque para o Tournedo de Costela, nhoque e opções de frutos do mar como salmão e polvo. Apreciam também o ambiente agradável e aconchegante, além dos preços justos pela qualidade. Os clientes elogiam consistentemente o serviço atencioso, simpático e profissional da equipe.",
+  "tripadvisor_description": "Com um cardápio bem diversificado, quem visita o Oliv transita pela culinária de países banhados pelo mar Mediterrâneo como Itália, Espanha, França, Portugal, Turquia e Grécia. Oferece saladas, massas, risotos, carnes, peixes e frutos do mar. Tudo preparado com ingredientes cuidadosamente selecionados, buscando trabalhar com fornecedores locais para demonstrar o que há de melhor em nossa região. O restaurante conta com uma boa carta de vinhos e de cervejas, com títulos nacionais e importados. Os sucos e drinks são feitos com frutas frescas compradas diariamente. A decoração do ambiente tem pegada moderna, no estilo industrial, promovendo um clima descontraído para todos os públicos",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/9b/69/4f/caption.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.918299530716755,
+      -49.0701181414084
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "18:30",
+      "23:30"
+    ],
+    "tuesday": [
+      "18:30",
+      "23:30"
+    ],
+    "wednesday": [
+      "18:30",
+      "23:30"
+    ],
+    "thursday": [
+      "18:30",
+      "23:30"
+    ],
+    "friday": [
+      "18:30",
+      "00:00"
+    ],
+    "saturday": [
+      "19:00",
+      "00:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "dinner"
+  ],
+  "description_lemmatized": "gastrobar destaque bolinho queijo brie forno geleia risotos decoração contemporâneo cardápio bem diversificar visita oliv transitar culinário país banhar mar mediterrâneo itália espanha França Portugal turquia gréciar oferecer salada masso risoto carne peixe fruto mar tudo preparar ingrediente cuidadosamente selecionar buscar trabalhar fornecedor local demonstrar bom região restaurante contar bom carta vinho cervejas título nacional importar suco drink fazer fruta fresco comprada diariamente decoração ambiente pegar moderno estilo industrial promover clima descontrair todo público frequentador dizer restaurante oferecer prato saboroso destaque tournedo Costela nhoque opção fruto mar salmão polvo aprecer ambiente agradável aconchegante além preço justo qualidade cliente elogiar consistentemente serviço atencioso simpático profissional equipe"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2494"
+  },
+  "id": "0x94df192ab2980905:0",
+  "name": "Pepper Jack Restaurante",
+  "google_maps_url": "https://maps.app.goo.gl/zqhknu2pJhwqGxDa7",
+  "address": "R. Joinville, 148 - Vila Nova, Blumenau - SC, 89035-200",
+  "rating": 4.8,
+  "google_maps_description": "Lanchonete em estilo americano com fartos búrgueres, brownies, milk-sakes e margaritas, em clima descontraído.",
+  "gemini_summary": "Os frequentadores dizem que a comida deste restaurante é deliciosa e saborosa, incluindo hambúrgueres fartos, tacos e costelas, com muitos destacando o serviço rápido. Apreciam também o ambiente agradável e convidativo, muitas vezes realçado por boa música. Os clientes elogiam consistentemente a equipe por ser atenciosa, simpática e profissional.",
+  "tripadvisor_description": "Perfeito para um encontro com amigos! O ambiente traz na arquitetura e decoração, a clara influência norte americana, passando um estilo casual e despojado que remete à cultura e aos tradicionais restaurantes americanos. O cardápio possui receitas desenvolvidas aqui no Brasil, e posteriormente validadas nos EUA. Especializados na culinária norte-americana, o carro-chefe são os fartos hambúrgueres com receitas especiais da casa, além de tacos, burritos, quesadillas, fritas, nachos, saladas, dentre outras deliciosas opções. Oferece, inclusive, opções sem glúten e veganas. Também conta com uma série de bebidas e drinks internacionais. Com originalidade, o restaurante adaptou as receitas ao gosto brasileiro, levando em consideração principalmente doses menores de pimenta e condimentos, com a preocupação de agradar os paladares nacionais.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/2f/ba/f9/burger-mamma-mia.jpg?w=1400&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.907863538093327,
+      -49.082491853651895
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "18:00",
+      "23:30"
+    ],
+    "tuesday": [
+      "18:00",
+      "23:30"
+    ],
+    "wednesday": [
+      "18:00",
+      "23:30"
+    ],
+    "thursday": [
+      "18:00",
+      "23:30"
+    ],
+    "friday": [
+      "18:00",
+      "00:00"
+    ],
+    "saturday": [
+      "18:00",
+      "00:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "dinner"
+  ],
+  "description_lemmatized": "Lanchonete estilo americano fartar búrguer brownie margarito clima descontrair perfeito encontro amigo ambiente trazer arquitetura decoração claro influência norte americano passar estilo casual despojar Remete cultura tradicional restaurante americano cardápio possuir receita desenvolver aqui Brasil posteriormente validar EUA especializados culinário fartos hambúrguer receita especial casa além taco burrito quesadillas frito nacho salar dentre outro delicioso opção oferecer inclusive opção sem glúten vegana contar série bebido drink internacional originalidade restaurante adaptar receita gosto brasileiro levar consideração principalmente dose pequeno pimentar condimento preocupação agradar paladar nacional frequentador dizer comida de este restaurante delicioso saboroso incluir hambúrguer fartar taco costela muito destacar serviço rápido aprecer ambiente agradável convidativo muitas vez realçar bom música cliente elogiar consistentemente equipe atencioso simpática profissional"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2495"
+  },
+  "id": "0x94df19f5fa0319f3:0",
+  "name": "Dora Marie – Cafeteria e Confeitaria Francesa em Blumenau",
+  "google_maps_url": "https://maps.app.goo.gl/sEAnkwNJKGdzB1C49",
+  "address": "R. Herbert Wehmuth, 05 - Velha, Blumenau - SC, 89036-001",
+  "rating": 4.9,
+  "google_maps_description": "",
+  "gemini_summary": "As pessoas dizem que este café oferece doces deliciosos e lindamente apresentados, incluindo entremets e cheesecakes, além de opções salgadas como bruschettas e quiches. Apreciam também a atmosfera aconchegante, charmosa e bem decorada, frequentemente descrita como convidativa e tranquila. Os visitantes elogiam consistentemente o serviço excelente e atencioso, notando que a equipe é simpática e eficiente.",
+  "tripadvisor_description": "Dora Marie é uma confeitaria e cafeteria francesa em Blumenau, trazendo a tradição e sofisticação das pâtisseries de Paris para a cidade. Com um ambiente elegante e acolhedor, oferece doces artesanais, cafés selecionados e um cardápio cuidadosamente elaborado para proporcionar uma experiência única. Localizada na Vila Flaggendorff, ao lado da Vila Germânica, Dora Marie se destaca pela qualidade dos ingredientes, excelência no atendimento e autenticidade em cada detalhe. Seja para um café especial, um momento de pausa ou uma experiência gastronômica diferenciada, Dora Marie é o lugar ideal para quem busca sabor e requinte no coração de Blumenau.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/6c/72/b4/caption.jpg?w=1400&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.916848568352037,
+      -49.083472431488765
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "08:00",
+      "19:00"
+    ],
+    "tuesday": [
+      "08:00",
+      "19:00"
+    ],
+    "wednesday": [
+      "08:00",
+      "19:00"
+    ],
+    "thursday": [
+      "08:00",
+      "19:00"
+    ],
+    "friday": [
+      "08:00",
+      "19:00"
+    ],
+    "saturday": [
+      "08:00",
+      "19:00"
+    ],
+    "sunday": [
+      "08:00",
+      "19:00"
+    ]
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "dor marie confeitario cafeterio francês blumenau trazer tradição sofisticação pâtisserie Paris cidade ambiente elegante acolhedor oferecer doce artesanal café selecionar cardápio cuidadosamente elaborar proporcionar experiência único localizar Vila flaggendorff lado Vila germânica dor marie destacar qualidade ingrediente excelência atendimento autenticidade cada detalhe café especial momento pausa experiência gastronômico diferenciar dor marie lugar ideal busca sabor requinte coração blumenau pessoa dizer café oferecer doce delicioso lindamente apresentar incluir entremet Cheesecakes além opção salgar bruschetta quiches aprecer atmosfer aconchegante charmoso bem decorar frequentemente descrito convidativa tranquilo visitante elogiar consistentemente serviço excelente atencioso notar equipe simpático eficiente"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2496"
+  },
+  "id": "0x94df19c2476916e3:0",
+  "name": "Restaurante | Martin Parrilla",
+  "google_maps_url": "https://maps.app.goo.gl/MdpRFLYEwY3HEm8d6",
+  "address": "Av. Martin Luther, 838 - Victor Konder, Blumenau - SC, 89012-010",
+  "rating": 4.9,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que as carnes do restaurante são deliciosas e de alta qualidade, especialmente as costelas saborosas e os bifes perfeitamente preparados. Apreciam também os acompanhamentos generosos e saborosos, como o tortéi e o purê de abóbora. Mencionam a atmosfera acolhedora e confortável, muitas vezes realçada por música agradável. Os clientes elogiam consistentemente o serviço excepcional e atencioso da equipe.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/e0/51/76/caption.jpg?w=1400&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.906614461156416,
+      -49.073056801964235
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "18:30",
+      "22:30"
+    ],
+    "wednesday": [
+      "18:30",
+      "22:30"
+    ],
+    "thursday": [
+      "18:30",
+      "22:30"
+    ],
+    "friday": [
+      "11:30",
+      "14:30",
+      "18:30",
+      "23:00"
+    ],
+    "saturday": [
+      "11:30",
+      "15:00",
+      "18:30",
+      "23:00"
+    ],
+    "sunday": [
+      "11:30",
+      "15:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer carne restaurante delicioso alto qualidade especialmente costela saboroso bife perfeitamente preparar aprecer acompanhamento generoso saboroso tortéi purê abóbora mencionar atmosfer acolhedor confortável muitas vez realçar música agradável cliente elogiar consistentemente serviço excepcional atencioso equipe"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2497"
+  },
+  "id": "0x94df192bbbd5d5bb:0",
+  "name": "Figueira Restaurante",
+  "google_maps_url": "https://maps.app.goo.gl/842pT1Lg83Vwi6De9",
+  "address": "R. Mariana Bronnemann, 527 - Velha, Blumenau - SC, 89036-080",
+  "rating": 4.8,
+  "google_maps_description": "Restaurante acolhedor que serve grelhados e drinks em um ambiente aconchegante e requintado.",
+  "gemini_summary": "Os frequentadores dizem que as carnes deste restaurante são deliciosas e bem preparadas, com muitos destacando o ponto de cozimento perfeito e o tamanho generoso das porções. Apreciam também o ambiente agradável e convidativo, além do serviço excelente e atencioso da equipe.",
+  "tripadvisor_description": "Com ambiente aconchegante, oferece um refúgio com elementos da natureza em meio ao centro urbano de Blumenau. Especializados em carnes nobres assadas em parrilla, churrasqueira típica, original da Argentina e Uruguai apresenta um cardápio variado com diversas opções de carnes e acompanhamentos. Também conta com uma extensa carta de cervejas e vinhos com cerca de 60 tipos de cervejas e 60 tipos de vinhos de diversas marcas nacionais e importados, além de um saboroso chope tirado na hora.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/d5/a0/75/caption.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91199993766112,
+      -49.085340630289686
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "18:30",
+      "00:00"
+    ],
+    "wednesday": [
+      "18:30",
+      "00:00"
+    ],
+    "thursday": [
+      "18:30",
+      "00:00"
+    ],
+    "friday": [
+      "11:30",
+      "14:30",
+      "18:30",
+      "00:00"
+    ],
+    "saturday": [
+      "11:30",
+      "14:30",
+      "19:00",
+      "00:00"
+    ],
+    "sunday": [
+      "11:30",
+      "14:30"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "restaurante acolhedor servir grelhado drink ambiente aconchegante requintar ambiente aconchegante oferecer refúgio elemento natureza meio Centro urbano blumenau especializados carne nobr assar parrilla churrasqueiro típico original argentina uruguai apresentar cardápio variado diversos opção carne acompanhamento contar extensa carta cerveja vinho cerca tipo cerveja tipo vinho diversos marca nacional importar além saboroso chope tirar hora frequentador dizer carne de este restaurante deliciosa bem preparar muito destacar ponto cozimento perfeito tamanho generoso porção aprecer ambiente agradável convidativo além serviço excelente atencioso equipe"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2498"
+  },
+  "id": "0x94df1f925f65034b:0",
+  "name": "Nonno Nico Restobar",
+  "google_maps_url": "https://maps.app.goo.gl/Thkmi32HBqVY5AQG7",
+  "address": "R. Antônio da Veiga, 213 - Victor Konder, Blumenau - SC, 89012-500",
+  "rating": 4.8,
+  "google_maps_description": "Cardápio com carnes, risotos e destaque às massas, vinhos e drinques em atmosfera cordial e contemporânea.",
+  "gemini_summary": "Os frequentadores dizem que os pratos italianos do restaurante são deliciosos e bem preparados, incluindo excelentes opções de massas e risotos, com muitos destacando os sabores autênticos. Eles também mencionam o ambiente acolhedor e encantador, que é perfeito para ocasiões especiais. Apreciam a equipe atenciosa e gentil, assim como os preços justos pela qualidade da comida e da experiência.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/0e/17/f0/img-20191128-wa0015-largejpg.jpg?w=1000&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.90686371139236,
+      -49.078358521585955
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "18:00",
+      "23:00"
+    ],
+    "tuesday": [
+      "18:00",
+      "23:00"
+    ],
+    "wednesday": [
+      "18:00",
+      "23:00"
+    ],
+    "thursday": [
+      "18:00",
+      "23:00"
+    ],
+    "friday": [
+      "18:00",
+      "00:00"
+    ],
+    "saturday": [
+      "18:00",
+      "00:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "dinner"
+  ],
+  "description_lemmatized": "cardápio carne risoto destaque massa vinho drinque atmosfer cordial contemporâneo frequentador dizer prato italiano restaurante delicioso bem preparar incluir excelente opção masso risoto muito destacar sabor autêntico mencionar ambiente acolhedor encantador perfeito ocasião especial aprecer equipe atencioso gentil assim preço justo qualidade comer experiência"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e2499"
+  },
+  "id": "0x94df1fb06980a08b:0",
+  "name": "Shake Água Verde",
+  "google_maps_url": "https://maps.app.goo.gl/HvE4qcvGEEwF88XR9",
+  "address": "R. Gen. Osório, 1859 - Sl 4, segundo andar - Água Verde, Blumenau - SC, 89041-605",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.cdninstagram.com/v/t51.82787-15/587558944_17973860717969449_3539940872183324250_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kHDKJqDCjT0Q7kNvwHd8h8l&_nc_oc=AdqYldJ5X2oMwzIxmr-KmAvhwUVh1K03ZRPeo-uOzL6HE5WjJ0Q7nbWGCJlB8mRFrqUoHhCi92T-RVYr_Qe9h9OK&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VQna0qYVEomJW8WWkaeQiQ&_nc_ss=7b689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRgcw0g5eIxV5yASzvb9JtuRCp7bz6mQWlHHspKKkTVzw&oe=6B0016C9",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91197840607024,
+      -49.11285324824217
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:40",
+      "14:30"
+    ],
+    "tuesday": [
+      "11:40",
+      "14:30"
+    ],
+    "wednesday": [
+      "11:40",
+      "14:30"
+    ],
+    "thursday": [
+      "11:40",
+      "14:30"
+    ],
+    "friday": [
+      "11:40",
+      "14:30"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e249a"
+  },
+  "id": "0x94df195aa9f871a3:0",
+  "name": "Frauzen Congelados - Gastronomia Fit | Marmitas Saudáveis Blumenau",
+  "google_maps_url": "https://maps.app.goo.gl/eJQnzQxj54tdUHzr6",
+  "address": "R. Gov. Jorge Lacerda, 433 - Velha, Blumenau - SC, 89045-000",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://cdn.neemo.com.br/uploads/item/photo/2294167/photo1709514283.jpeg.webp",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.924524495122515,
+      -49.105455810309955
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "07:30",
+      "17:30"
+    ],
+    "tuesday": [
+      "07:30",
+      "17:30"
+    ],
+    "wednesday": [
+      "07:30",
+      "17:30"
+    ],
+    "thursday": [
+      "07:30",
+      "17:30"
+    ],
+    "friday": [
+      "07:30",
+      "17:30"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e249b"
+  },
+  "id": "0x94defd80e5de4f0f:0",
+  "name": "Nutramais Restaurantes",
+  "google_maps_url": "https://maps.app.goo.gl/JzTB7bUh8z5Hi6L29",
+  "address": "R. Dr. Blumenau, 2459 - Galpão C - Encano, Indaial - SC, 89086-260",
+  "rating": 4.5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.fnvt11-1.fna.fbcdn.net/v/t1.6435-9/83977494_1742185795924199_8557146098697764864_n.jpg?stp=dst-jpg_tt6&cstp=mx720x960&ctp=s720x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=C-OW3nBtY0sQ7kNvwHvpU2Z&_nc_oc=AdrUM-1_yG4nmqSnL3CH9LFObE7lgsMbA5_meeT5-erYGtgjPZJwMAsR3g-7AGnnNfE6eqKud3Kgt4mpwvyZTZAA&_nc_zt=23&_nc_ht=scontent.fnvt11-1.fna&_nc_gid=lAGXeBoQX-Su1luUZjI-7w&_nc_ss=7b289&oh=00_AQSdcM5Dj6S2kQ8qhFqErjDbvm8_T2Hp1LuonFBddYWulg&oe=6B21D1EE",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.888368998806744,
+      -49.21358789585288
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "00:00",
+      "00:00"
+    ],
+    "tuesday": [
+      "00:00",
+      "00:00"
+    ],
+    "wednesday": [
+      "00:00",
+      "00:00"
+    ],
+    "thursday": [
+      "00:00",
+      "00:00"
+    ],
+    "friday": [
+      "00:00",
+      "00:00"
+    ],
+    "saturday": [
+      "00:00",
+      "00:00"
+    ],
+    "sunday": [
+      "00:00",
+      "00:00"
+    ]
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e249c"
+  },
+  "id": "0x94df1bfe03aaf8c9:0",
+  "name": "Eat Well Healthy Food",
+  "google_maps_url": "https://maps.app.goo.gl/eb3rCsDX3EP8mPjF6",
+  "address": "R. Eugen Fouquet, 122 - Victor Konder, Blumenau - SC, 89012-140",
+  "rating": 4.5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.fbnu9-1.fna.fbcdn.net/v/t39.30808-6/469073989_18472552807015580_2808986811665625141_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1456&ctp=s1440x1456&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=D1jjEsjGv9oQ7kNvwG_XfX8&_nc_oc=AdqqUA51NfXApoU0Ny0w6t038Dw2srFqtInNpEj5MjOUcuiESChrA5Bsz5NL-VFWDlU8HKeGJheMVWJQdfgMEkFZ&_nc_zt=23&_nc_ht=scontent.fbnu9-1.fna&_nc_gid=cYTswBJiT0GcI6KSOZl1wg&_nc_ss=7b289&oh=00_AQTVRo3pbvOwL3EG8dTwMv7lkFQWXpVHq9vbUc9-6CwZ2g&oe=6AFFFCDE",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91132816761833,
+      -49.07365674435518
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "08:00",
+      "17:00"
+    ],
+    "tuesday": [
+      "08:00",
+      "17:00"
+    ],
+    "wednesday": [
+      "08:00",
+      "17:00"
+    ],
+    "thursday": [
+      "08:00",
+      "17:00"
+    ],
+    "friday": [
+      "08:00",
+      "17:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e249d"
+  },
+  "id": "0x94df1fb4f7fecadb:0",
+  "name": "Frozen Marmitas Fit",
+  "google_maps_url": "https://maps.app.goo.gl/8PG8pz9sZXdR24Cq9",
+  "address": "Rua Ageu Adão Sabino de Souza, 138 - Fortaleza Alta, Blumenau - SC, 89058-080",
+  "rating": 5,
+  "google_maps_description": "",
+  "gemini_summary": "As pessoas dizem que este serviço de entrega de refeições oferece refeições congeladas deliciosas, bem temperadas e variadas, que têm gosto de comida caseira e são ideais para a rotina diária. Elas também destacam a equipe excelente e atenciosa, que oferece um ótimo serviço e é flexível com as entregas. Outras pessoas também mencionam a entrega conveniente e pontual, com os pedidos chegando no dia escolhido.",
+  "tripadvisor_description": "",
+  "image_url": "https://frozenmarmitasfit.com.br/wp-content/uploads/2026/08/image00107-2-2048x2048.jpeg.webp",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.854020977173487,
+      -49.04598536329465
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "09:00",
+      "17:00"
+    ],
+    "tuesday": [
+      "09:00",
+      "17:00"
+    ],
+    "wednesday": [
+      "09:00",
+      "17:00"
+    ],
+    "thursday": [
+      "09:00",
+      "17:00"
+    ],
+    "friday": [
+      "09:00",
+      "17:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "pessoa dizer serviço entregar refeição oferecer refeição congelar deliciosa bem temperado variar ter gostar comida caseiro ideal rotina diário destacar equipe excelente atencioso oferecer bom serviço flexível entrega outro pessoa mencionar entrega conveniente pontual pedido chegar dia escolher"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e249e"
+  },
+  "id": "0x94df1d33ead81343:0",
+  "name": "Bistrô Pai D'égua",
+  "google_maps_url": "https://maps.app.goo.gl/kywAQMn7aCU4s1kh7",
+  "address": "R. Gen. Osório, 3730 - Velha, Blumenau - SC, 89042-000",
+  "rating": 4.4,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que a deliciosa culinária paraense deste restaurante, incluindo charque saboroso, peixe frito e maionese de jambu, é excepcional. Apreciam também a equipe atenciosa e acolhedora, o ambiente agradável e o estacionamento conveniente. Algumas pessoas dizem que o serviço pode ser lento.",
+  "tripadvisor_description": "",
+  "image_url": "https://cdb-static-files.s3.amazonaws.com/wp-content/uploads/2026/03/06123104/bistropaidegua_bolinhodetacaca_blumenau_2026_neyscheeffer.jpg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.907033579468298,
+      -49.129552477673954
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [],
+    "wednesday": [
+      "11:00",
+      "14:30",
+      "18:30",
+      "23:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:30",
+      "18:30",
+      "23:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:30",
+      "18:30",
+      "23:00"
+    ],
+    "saturday": [
+      "12:00",
+      "23:30"
+    ],
+    "sunday": [
+      "12:00",
+      "23:30"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "frequentador dizer delicioso culinária paraense de este restaurante incluir charque saboroso peixe frito maionese jambu excepcional aprecer equipe atencioso acolhedor ambiente agradável estacionamento conveniente algum pessoa dizer serviço poder lento"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e249f"
+  },
+  "id": "0x94df18c387e4e047:0",
+  "name": "Nutri Lounge Centro - Espaço Herbalife",
+  "google_maps_url": "https://maps.app.goo.gl/x3w1JeunnM9R2ixG8",
+  "address": "R. Pres. Getúlio Vargas, 22 - Centro, Blumenau - SC, 89010-140",
+  "rating": 4.7,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.cdninstagram.com/v/t51.82787-15/527416853_18071351519082658_8446738457962122119_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lPHI8wmBf0QQ7kNvwGcdUeC&_nc_oc=Adr9YvI034oNK2U-LI0rKD7VjDlZdKllMUKPb9xJ25LqSDJJOICsXZ_q8yHhF9J-yel3_B4j0HEFYQckCl0SHGus&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=EOFLBawH4tYvUBqtkTtK5w&_nc_ss=7b689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRUAfeziT4qvH5Q_tJpjMyogPI0jr6e8smepxj-_AYIKw&oe=6B001CB3",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.91763442835296,
+      -49.0684558668174
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "15:00",
+      "17:00",
+      "19:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "15:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "15:00",
+      "17:00",
+      "19:00"
+    ],
+    "thursday": [
+      "11:00",
+      "15:00"
+    ],
+    "friday": [
+      "11:00",
+      "15:00"
+    ],
+    "saturday": [
+      "11:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a0"
+  },
+  "id": "0x94df1ee8c9ce17a5:0",
+  "name": "Restaurante Donna Yolannda",
+  "google_maps_url": "https://maps.app.goo.gl/pZcqbj1qezqNiMdi7",
+  "address": "R. Bahia, 819 - Salto, Blumenau - SC, 89031-000",
+  "rating": 4.5,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que apreciam a grande variedade de comida caseira saborosa do restaurante, incluindo muitas opções de sobremesa, e destacam que os pratos são repostos. Eles também ressaltam o excelente serviço, os preços justos e o ambiente confortável e tranquilo. Algumas avaliações mencionam que a comida pode estar fria.",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.fbnu9-1.fna.fbcdn.net/v/t39.99422-6/866289718_1127308333151374_1544031416609309462_n.png?stp=dst-jpg_tt6&cstp=mx720x720&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LjysI0VON3YQ7kNvwFU16ue&_nc_oc=AdqjaDZOP8mJEIhVY_9agncMLKIcL3nvEZczztlAenXqtvx-4_soZt7VOg-uCoFiU90buj1ERgFRb_a63kO6jXrw&_nc_zt=14&_nc_ht=scontent.fbnu9-1.fna&_nc_gid=Tgr1SYbRoAUzsvlhLFPtJA&_nc_ss=7b289&oh=00_AQRPGnFJeAKBMX48U-zWvesF2z88Q__yxu-oHM8eDkbndg&oe=6B00359A",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.887824665559002,
+      -49.093130695152595
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:00"
+    ],
+    "saturday": [],
+    "sunday": [
+      "11:00",
+      "14:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "frequentador dizer aprecer grande variedade comer caseiro saboroso restaurante incluir muito opção sobremês destacar prato reposto ressaltar excelente serviço preço justar ambiente confortável tranquilo algum avaliação mencionar comida poder fria"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a1"
+  },
+  "id": "0x94df1fa7bd93e6ab:0",
+  "name": "Ambrosia Gastro Pizza Bar - ( Buffet,, Marmitas e Eventos)",
+  "google_maps_url": "https://maps.app.goo.gl/F9RnqpBmjAp2gH3CA",
+  "address": "R. Alm. Barroso, 1051 - Vila Nova, Blumenau - SC, 89035-402",
+  "rating": 4.5,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "Buffet, Grill e Eventos. Aberto de segunda a sábado das 11h as 14h",
+  "image_url": "https://www.ambrosiagastropizzabar.com.br/wp-content/uploads/2025/02/IMG_0192-scaled.jpg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.90194174820122,
+      -49.08896321463088
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:15",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:15",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:15",
+      "14:00"
+    ],
+    "thursday": [
+      "11:15",
+      "14:00"
+    ],
+    "friday": [
+      "11:15",
+      "14:00"
+    ],
+    "saturday": [],
+    "sunday": [
+      "11:15",
+      "14:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "buffetr grill evento abrir segundo sábado"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a2"
+  },
+  "id": "0x94df1ff3b120e2db:0",
+  "name": "Divino Tempero Restaurante",
+  "google_maps_url": "https://maps.app.goo.gl/ZiniRx1ZdU3eCZma8",
+  "address": "R. José Deeke, 937 - Escola Agrícola, Blumenau - SC, 89031-401",
+  "rating": 4.6,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHo5tmggcnWqWJtpRUeF5noZrhbMTMUmEHoSU8_mQpxCOU-TsxGXwE5lUz_OdTMl8ItEaQx6coq9E0bGgsBmpa-ge6hVt7LQeG-yJaGsKEWeMyB_RMyEBsAn6xgV01ATE-PKFQ-g=w215-h280-p-k-no",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.889624389335335,
+      -49.1075094210899
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:00"
+    ],
+    "saturday": [
+      "11:00",
+      "14:00"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a3"
+  },
+  "id": "0x94df18bfe8d9f45f:0",
+  "name": "Restaurante Moinho do Vale",
+  "google_maps_url": "https://maps.app.goo.gl/GyhVPFDvL6X6VJnv5",
+  "address": "R. Porto Rico, 66 - Ponta Aguda, Blumenau - SC, 89050-010",
+  "rating": 4.6,
+  "google_maps_description": "Restaurante iluminado em um moinho de vento com vista para o rio que serve pratos sofisticados.",
+  "gemini_summary": "Os frequentadores dizem que a comida do restaurante é deliciosa e variada, incluindo excelente culinária alemã, frutos do mar frescos e risotos saborosos. Eles também destacam o ambiente agradável, muitas vezes com música ao vivo, e a equipe atenciosa e simpática. Os clientes mencionam as belas vistas para o rio e o estacionamento conveniente.",
+  "tripadvisor_description": "O Restaurante Moinho do Vale preza por oferecer cardápios finamente elaborados, que contrastem com o requinte de sua história e com a tradição da própria cidade de Blumenau. Além disso, o Restaurante é especializado nas delícias da cozinha internacional e oferece uma ampla carta de vinhos especiais, vindos da própria adega, coquetéis ou rótulos de cervejas artesanais importadas e da região. Todos os detalhes que compõem o Moinho do Vale o tornam exclusivo em todos os sentidos e inesquecível ao ponto.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/47/ac/76/caption.jpg?w=900&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.918799068123768,
+      -49.06026582457971
+    ]
+  },
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [
+      "11:30",
+      "14:30",
+      "19:00",
+      "23:00"
+    ],
+    "wednesday": [
+      "11:30",
+      "14:30",
+      "19:00",
+      "23:00"
+    ],
+    "thursday": [
+      "11:30",
+      "14:30",
+      "19:00",
+      "23:00"
+    ],
+    "friday": [
+      "11:30",
+      "14:30",
+      "19:00",
+      "23:00"
+    ],
+    "saturday": [
+      "11:30",
+      "14:30",
+      "19:00",
+      "22:30"
+    ],
+    "sunday": [
+      "11:30",
+      "14:30"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "restaurante iluminar moinho vento ver rio servir prato sofisticar restaurante moinho valer preza oferecer cardápio finamente elaborar contraster requinte histório tradição próprio cidade blumenau além de isso restaurante especializar delício cozinha internacional oferecer amplo carto vinho especial vinr próprio adegar coquetel rótulo cerveja artesanal importar região todo detalhe compor moinho valer tornar exclusivo todo sentir inesquecível ponto frequentador dizer comida restaurante delicioso variar incluir excelente culinária alemão fruto mar fresco risoto saboroso destacar ambiente agradável muitas vez música vivo equipe atencioso simpático cliente mencionar belo ver Rio estacionamento conveniente"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a4"
+  },
+  "id": "0x94df1ede59792de9:0",
+  "name": "uISTAM! Wrap House",
+  "google_maps_url": "https://maps.app.goo.gl/VRgNoG9qnpaWNWT37",
+  "address": "R. São Paulo, 3167 - Itoupava Seca, Blumenau - SC, 89030-001",
+  "rating": 4.7,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://static.ifood-static.com.br/image/upload/t_medium/pratos/1df60b1c-224e-42f9-8ce1-574a9fe07ead/202312200822_C30X_i.jpg",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.89207895943081,
+      -49.08448881364877
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "09:00",
+      "20:30"
+    ],
+    "tuesday": [
+      "09:00",
+      "20:30"
+    ],
+    "wednesday": [
+      "09:00",
+      "20:30"
+    ],
+    "thursday": [
+      "09:00",
+      "20:30"
+    ],
+    "friday": [
+      "09:00",
+      "20:30"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": ""
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a5"
+  },
+  "id": "0x94df1ee19d73e25d:0",
+  "name": "Restaurante Krauss",
+  "google_maps_url": "https://maps.app.goo.gl/5pbcwFdfV6C4dHAx9",
+  "address": "R. Dois de Setembro, 3233 - Itoupava Norte, Blumenau - SC, 89052-504",
+  "rating": 4.6,
+  "google_maps_description": "Buffet variado e farto com opção de mignon, peixe, lasanha, hambúrgueres e saladas, em clima casual.",
+  "gemini_summary": "Os frequentadores dizem que a comida caseira do restaurante é deliciosa, bem temperada e inclui uma grande variedade de saladas, carnes e carboidratos, além de excelentes sobremesas. Eles também destacam os preços acessíveis e a equipe atenciosa e prestativa. Os clientes mencionam as opções de estacionamento convenientes e amplas.",
+  "tripadvisor_description": "",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/15/76/56/frango.jpg?w=600&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.88478803700207,
+      -49.08436074219677
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:30"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:30"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:30"
+    ],
+    "thursday": [
+      "11:00",
+      "14:30"
+    ],
+    "friday": [
+      "11:00",
+      "14:30"
+    ],
+    "saturday": [
+      "11:00",
+      "14:30"
+    ],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": "buffetr variar farto opção mignon peixe lasanhar hambúrguer salada clima casual frequentador dizer comida caseiro restaurante delicioso bem temperar incluir grande variedade salar carne carboidrato além excelente sobremês destacar preço acessível equipe atencioso prestativo cliente mencionar opção estacionamento conveniente ampla"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a6"
+  },
+  "id": "0x94df1973e56bf46d:0",
+  "name": "Divino Fogão - Shopping Neumarkt",
+  "google_maps_url": "https://maps.app.goo.gl/A8uHS9N3E75zpYaX6",
+  "address": "R. 7 de Setembro, 1213 - Centro, Blumenau - SC, 89010-911",
+  "rating": 4,
+  "google_maps_description": "Cadeia de restaurantes da cozinha caseira mineira por peso para consumo em mesinhas de praças de alimentação.",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://assets.duogourmet.com.br/restaurants/6a5776b0de6330795bbfc585/cover.jpg?v=202609221620",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.920586143527196,
+      -49.069788118510395
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "21:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "21:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "21:00"
+    ],
+    "thursday": [
+      "11:00",
+      "21:00"
+    ],
+    "friday": [
+      "11:00",
+      "21:00"
+    ],
+    "saturday": [
+      "11:00",
+      "22:00"
+    ],
+    "sunday": [
+      "11:00",
+      "21:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "cadear restaurante cozinha caseira Mineira peso consumo mesinho praça alimentação"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a7"
+  },
+  "id": "0x94df19c667abf3f5:0",
+  "name": "Tomato Pasta e Pizza - Shopping H",
+  "google_maps_url": "https://maps.app.goo.gl/etJ6kWe9zeZmkFN6A",
+  "address": "R. Curt Hering, 126 - Centro, Blumenau - SC, 89010-030",
+  "rating": 4.5,
+  "google_maps_description": "",
+  "gemini_summary": "Os frequentadores dizem que as pizzas do restaurante são deliciosas, com massa saborosa e ingredientes frescos, e apreciam o cardápio variado com muitas opções atraentes. Mencionam também o ambiente acolhedor, o serviço rápido e a equipe atenciosa. Algumas pessoas dizem que a comida pode ser cara.",
+  "tripadvisor_description": "A Tomato é a pizzaria italiana do Shopping H, no Centro de Blumenau, na Rua Curt Hering. Nossa pizza é de fermentação natural, com massa leve e crocante, e as massas seguem a mesma calma da cozinha italiana, com ingredientes escolhidos um a um. Abrimos todos os dias para almoço e jantar, num salão que recebe bem a família, os amigos ou um encontro a dois. O estacionamento coberto do shopping fica a poucos passos. Prefere comer em casa? Entregamos pelo iFood. Vem provar sem pressa.",
+  "image_url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/d7/5c/66/caption.jpg?w=1100&h=-1&s=1",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.921546903526234,
+      -49.06470750209114
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "23:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "23:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "23:00"
+    ],
+    "thursday": [
+      "11:00",
+      "23:00"
+    ],
+    "friday": [
+      "11:00",
+      "23:00"
+    ],
+    "saturday": [
+      "11:00",
+      "23:00"
+    ],
+    "sunday": [
+      "10:00",
+      "22:00"
+    ]
+  },
+  "meal_categories": [
+    "lunch",
+    "dinner"
+  ],
+  "description_lemmatized": "tomato pizzario italiano shopping h Centro Blumenau rua Curt heringr pizza fermentação natural massa levar crocante massa seguir mesmo calma cozinho italiano ingrediente escolher abrimos todo dia almoço jantar salão receber bem família amigo encontro dois estacionamento coberto shopping ficar pouco passo preferir comer casa entregar ifood vir provar sem pressa frequentador dizer pizza restaurante delicioso massa saboroso ingrediente fresco aprecer cardápio variar muito opção atraente mencionar ambiente acolhedor serviço rápido equipe atencioso algum pessoa dizer comida poder cara"
+},
+{
+  "_id": {
+    "$oid": "6afae4cabcd0582ebc1e24a8"
+  },
+  "id": "0x94df1891f8b8e1fd:0",
+  "name": "Restaurante Vó Marta",
+  "google_maps_url": "https://maps.app.goo.gl/oUY1uVWrBfxGDHGu8",
+  "address": "R. Max Wehmuth, 91 - Garcia, Blumenau - SC, 89020-110",
+  "rating": 4.8,
+  "google_maps_description": "",
+  "gemini_summary": "",
+  "tripadvisor_description": "",
+  "image_url": "https://scontent.fbnu11-1.fna.fbcdn.net/v/t39.30808-6/512665975_3695556033922154_1296254333172644301_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x810&ctp=s1440x810&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PmbxM0axqb0Q7kNvwEkGNSh&_nc_oc=AdpJszfKtaBChT6p0JL_yaBRvET7ogQGCuF9mOotVGFrcm1WogNW0gD8xLlh1_MejpRspqt0Z8UOHAsUcd6sq7ln&_nc_zt=23&_nc_ht=scontent.fbnu11-1.fna&_nc_gid=7WYVZW1qpu1f6BXhWKyCQA&_nc_ss=7b289&oh=00_AQT7Md7KEa3ienwHuXhshSIZ7aWbcP7H6X9iOFKHlNWatA&oe=6B0008EF",
+  "coordinates": {
+    "type": "Point",
+    "coordinates": [
+      -26.92787255197623,
+      -49.05643280328902
+    ]
+  },
+  "opening_hours": {
+    "monday": [
+      "11:00",
+      "14:00"
+    ],
+    "tuesday": [
+      "11:00",
+      "14:00"
+    ],
+    "wednesday": [
+      "11:00",
+      "14:00"
+    ],
+    "thursday": [
+      "11:00",
+      "14:00"
+    ],
+    "friday": [
+      "11:00",
+      "14:00"
+    ],
+    "saturday": [],
+    "sunday": []
+  },
+  "meal_categories": [
+    "lunch"
+  ],
+  "description_lemmatized": ""
+}]

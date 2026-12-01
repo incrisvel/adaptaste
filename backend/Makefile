@@ -1,7 +1,10 @@
-.PHONY: run format-db preprocess artifacts places tfidf embeddings evaluate nlp-setup
+.PHONY: run install format-db preprocess artifacts places tfidf embeddings evaluate nlp-setup
+
+install:
+	uv sync
 
 run:
-	uv run uvicorn main:app --app-dir src --reload
+	uv run uvicorn main:app --app-dir src --reload --host 0.0.0.0
 
 format-db:
 	PYTHONPATH=src uv run python scripts/format_reviews.py
