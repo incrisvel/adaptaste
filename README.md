@@ -82,6 +82,7 @@ flowchart LR
 │   │   └── core/            # configuração e conexão com o MongoDB
 │   ├── scripts/             # pré-processamento, geração de artefatos, avaliação
 │   ├── tests/               # testes pytest
+│   ├── .env.example         # variáveis de ambiente (copie para .env)
 │   ├── data/seeds/          # condições alimentares (seed)
 │   └── Makefile
 ├── frontend/
@@ -117,9 +118,24 @@ curl "http://localhost:8000/recommendations?q=opções sem glúten&eating_condit
 
 ## Como executar
 
+### Configuração (`.env`)
+
+O backend lê as variáveis de `backend/.env`. Copie o exemplo antes de rodar fora do Docker:
+
+```bash
+cp backend/.env.example backend/.env
+```
+
+- `MONGO_URI`: conexão com o MongoDB. O exemplo aponta para `localhost:27017`, usado quando o backend roda fora do Docker. No `docker compose up` completo, o `docker-compose.yml` sobrescreve essa variável com o host `mongo`.
+- `ARTIFACTS_DIR`: diretório dos artefatos gerados por `make artifacts` (o exemplo usa `artifacts`).
+
+O `.env` é ignorado pelo git; versione apenas o `.env.example`.
+
 ### Com Docker (recomendado)
 
 Requisitos: Docker e Docker Compose.
+
+O `docker-compose.yml` já define `MONGO_URI`, então não é preciso criar o `.env` para esse caminho.
 
 ```bash
 docker compose up --build --remove-orphans
@@ -162,6 +178,7 @@ docker compose run --rm mongo-seed
 
 ```bash
 cd backend
+cp .env.example .env
 make install nlp-setup
 make preprocess
 make artifacts

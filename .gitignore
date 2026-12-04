@@ -5,3 +5,6 @@ __pycache__/
 .venv/
 reviews_preprocessed.json
 .ipynb_checkpoints
+.env
+.env.*
+!.env.example
