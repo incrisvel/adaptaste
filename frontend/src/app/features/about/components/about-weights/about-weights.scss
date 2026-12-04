@@ -1,0 +1,41 @@
+:host {
+  display: block;
+}
+
+.weights {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.weights__bar {
+  display: flex;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.weights__bar span {
+  padding: 0.7rem 0.9rem;
+}
+
+.weights__relevance {
+  flex: 2;
+  border-radius: var(--ui-radius-sm) 0.3rem 0.3rem var(--ui-radius-sm);
+  background: var(--ui-black);
+  color: var(--ui-surface);
+}
+
+.weights__priorities {
+  flex: 1;
+  border-radius: 0.3rem var(--ui-radius-sm) var(--ui-radius-sm) 0.3rem;
+  background: var(--ui-orange);
+  color: var(--ui-black);
+}
+
+figcaption {
+  max-width: 40rem;
+  color: var(--ui-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

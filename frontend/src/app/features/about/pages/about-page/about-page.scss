@@ -1,0 +1,79 @@
+:host {
+  display: block;
+}
+
+.about-page {
+  display: grid;
+  gap: 2.6rem;
+  padding-top: clamp(1.5rem, 6vw, 3.5rem);
+}
+
+.about-hero {
+  display: grid;
+  gap: 0.9rem;
+  justify-items: start;
+  padding: 0 0.25rem;
+}
+
+.about-hero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 8vw, 4.2rem);
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 0.96;
+}
+
+.about-hero p {
+  max-width: 36rem;
+  margin: 0;
+  color: var(--ui-muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.about-hero__authors {
+  font-size: 0.9rem;
+}
+
+.about-hero__cta,
+.about-link {
+  display: inline-block;
+  padding: 0.7rem 1.1rem;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-black);
+  color: var(--ui-surface);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+section {
+  display: grid;
+  gap: 0.9rem;
+  padding: 0 0.25rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+section p,
+.list li {
+  max-width: 40rem;
+  margin: 0;
+  color: color-mix(in srgb, var(--ui-ink) 82%, var(--ui-muted));
+  line-height: 1.6;
+}
+
+.list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.list li::marker {
+  color: var(--ui-orange-strong);
+}

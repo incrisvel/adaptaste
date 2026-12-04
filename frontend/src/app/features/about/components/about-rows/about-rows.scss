@@ -1,0 +1,34 @@
+:host {
+  display: block;
+}
+
+.rows {
+  display: grid;
+  margin: 0;
+  border-top: 1px solid var(--ui-line);
+}
+
+.rows > div {
+  display: grid;
+  gap: 0.15rem 1.5rem;
+  grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--ui-line);
+}
+
+dt {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+dd {
+  margin: 0;
+  color: color-mix(in srgb, var(--ui-ink) 82%, var(--ui-muted));
+  line-height: 1.6;
+}
+
+@media (max-width: 560px) {
+  .rows > div {
+    grid-template-columns: 1fr;
+  }
+}

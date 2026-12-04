@@ -1,0 +1,50 @@
+:host {
+  display: block;
+}
+
+.steps {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.steps li {
+  position: relative;
+  padding: 1rem 1.1rem 1rem 3.2rem;
+  border-radius: var(--ui-radius-md);
+  background: var(--ui-surface);
+  box-shadow: var(--ui-shadow-soft);
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 1rem;
+  left: 1.1rem;
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-orange-soft);
+  color: var(--ui-orange-strong);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+p {
+  max-width: 40rem;
+  margin: 0;
+  color: color-mix(in srgb, var(--ui-ink) 82%, var(--ui-muted));
+  line-height: 1.6;
+}

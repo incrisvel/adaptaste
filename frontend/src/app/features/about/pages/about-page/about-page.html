@@ -1,0 +1,80 @@
+<article class="about-page">
+  <header class="about-hero">
+    <h1>Onde comer<br />com restrição alimentar</h1>
+    <p>
+      O AdapTaste recomenda restaurantes de Blumenau a partir do que as pessoas
+      escrevem nas avaliações. É um projeto acadêmico de Processamento de
+      Linguagem Natural (PLN), da disciplina de PLN do curso de Ciência da
+      Computação da FURB.
+    </p>
+    @if (content.authors.length) {
+      <p class="about-hero__authors">Autoria: {{ content.authors.join(', ') }}</p>
+    }
+    <a class="about-hero__cta" routerLink="/">Experimentar a busca</a>
+  </header>
+
+  <section aria-labelledby="problem">
+    <h2 id="problem">O problema</h2>
+    <p>
+      Quem evita glúten, lactose ou açúcar descobre pouco olhando só a nota de
+      um restaurante. A informação útil está nos textos: a descrição do lugar e
+      o que os clientes contam. O AdapTaste lê esses textos e os aproxima do seu
+      perfil alimentar.
+    </p>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">Como a recomendação é feita</h2>
+    <about-steps [steps]="content.steps" />
+    <about-weights />
+  </section>
+
+  <section aria-labelledby="techniques">
+    <h2 id="techniques">Técnicas de PLN</h2>
+    <about-rows [rows]="content.techniques" />
+  </section>
+
+  <section aria-labelledby="data">
+    <h2 id="data">Dados</h2>
+    <ul class="list">
+      @for (fact of content.dataFacts; track fact) {
+        <li>{{ fact }}</li>
+      }
+    </ul>
+  </section>
+
+  <section aria-labelledby="examples">
+    <h2 id="examples">Exemplos de entrada e saída</h2>
+    <p>
+      Consultas usadas para testar a busca e os lugares que esperamos ver no
+      topo. São os rótulos da avaliação, não o resultado de uma execução.
+    </p>
+    <about-rows [rows]="content.examples" />
+  </section>
+
+  <section aria-labelledby="results">
+    <h2 id="results">Experimentos do projeto</h2>
+    <p>
+      Resultados dos notebooks do semestre. Eles guiaram as escolhas, mas
+      classificação, clusterização e NER não fazem parte da aplicação.
+    </p>
+    <about-rows [rows]="content.notebookResults" />
+  </section>
+
+  <section aria-labelledby="limits">
+    <h2 id="limits">Limitações</h2>
+    <ul class="list">
+      @for (item of content.limitations; track item) {
+        <li>{{ item }}</li>
+      }
+    </ul>
+  </section>
+
+  <section aria-labelledby="usage">
+    <h2 id="usage">Como usar</h2>
+    <about-steps [steps]="content.usage" />
+    <p>
+      <a class="about-link" routerLink="/profile">Montar meu perfil</a>
+    </p>
+  </section>
+</article>
