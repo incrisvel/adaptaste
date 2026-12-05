@@ -1,6 +1,6 @@
 # Testes de busca — cenários e resultados
 
-> Execução em 04/12/2026 contra a API local (`GET/POST /recommendations`), com `k = 3`.
+> Execução contra a API local (`GET/POST /recommendations`), com `k = 3`.
 > As tabelas foram geradas por [`backend/scripts/search_scenarios.py`](../backend/scripts/search_scenarios.py) (`--suite`).
 
 ## Objetivo

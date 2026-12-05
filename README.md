@@ -214,7 +214,7 @@ uv run pytest
 
 Cobrem recuperação, fusão, ranking, adequação alimentar, horário de funcionamento, refeição e o corpus.
 
-Cenários de busca com parâmetros e resultados: [`docs/resultados-busca.md`](./docs/resultados-busca.md). Para regerar as tabelas com a API no ar:
+Cenários de busca com parâmetros e resultados: [`docs/search-results.md`](./docs/search-results.md). Para regerar as tabelas com a API no ar:
 
 ```bash
 cd backend
