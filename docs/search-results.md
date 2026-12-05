@@ -1,7 +1,7 @@
-# Testes de busca — cenários e resultados
+# Análise de Resultados: Testes de Busca
 
-> Execução contra a API local (`GET/POST /recommendations`), com `k = 3`.
-> As tabelas foram geradas por [`backend/scripts/search_scenarios.py`](../backend/scripts/search_scenarios.py) (`--suite`).
+> Execução contra a API local (GET/POST /recommendations), que considera os k primeiros estabelecimentos recomendados em cada busca, com k = 3.
+> As tabelas foram geradas por [backend/scripts/search_scenarios.py](../backend/scripts/search_scenarios.py) (--suite).
 
 ## Objetivo
 
