@@ -46,10 +46,10 @@ Fluxo completo (diagrama detalhado em [`docs/recommendation-pipeline.md`](./docs
 | Item             | Descrição                                                                                                                                                                                |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Fonte            | Avaliações públicas do Google Reviews e descrições dos estabelecimentos (Google Maps, TripAdvisor e resumo do Google Maps)                                                               |
-| Estabelecimentos | 52 registros em `reviews.places.json`, equivalentes a **50 restaurantes distintos com avaliações**: um aparece duplicado (dois `id`s com o mesmo nome) e um não tem avaliações coletadas |
+| Estabelecimentos | 52 registros em `data/reviews.places.json`, equivalentes a **50 restaurantes distintos com avaliações**: um aparece duplicado (dois `id`s com o mesmo nome) e um não tem avaliações coletadas |
 | Avaliações       | 34.808 registros, dos quais **20.108 têm texto** e formam o corpus indexado                                                                                                              |
 | Coleta           | [Google Reviews Scraper Pro](https://github.com/georgekhananaev/google-reviews-scraper-pro) (Python + Selenium), configurado por YAML, com coleta incremental                            |
-| Armazenamento    | MongoDB (`places`, `reviews`, `eating_conditions`), importado dos dumps JSON da raiz                                                                                                     |
+| Armazenamento    | MongoDB (`places`, `reviews`, `eating_conditions`), importado dos dumps JSON de `data/`                                                                                                     |
 
 Descrições disponíveis: 31 lugares com `gemini_summary`, 14 com `google_maps_description` e 13 com `tripadvisor_description`; o texto usado é a união das que existirem.
 
@@ -94,9 +94,10 @@ flowchart LR
 ├── notebooks/               # experimentos do semestre (.ipynb)
 ├── docs/                    # pipeline de recomendação (Mermaid)
 ├── docker-compose.yml
-├── reviews.places.json
-├── reviews.eating_conditions.json
-└── reviews.reviews.json
+├── data/                    # dumps JSON importados pelo mongo-seed
+│   ├── reviews.places.json
+│   ├── reviews.eating_conditions.json
+│   └── reviews.reviews.json
 ```
 
 ## API

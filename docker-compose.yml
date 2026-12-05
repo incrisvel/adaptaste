@@ -51,9 +51,9 @@ services:
       mongo:
         condition: service_healthy
     volumes:
-      - ./reviews.places.json:/dumps/places.json:ro
-      - ./reviews.eating_conditions.json:/dumps/eating_conditions.json:ro
-      - ./reviews.reviews.json:/dumps/reviews.json:ro
+      - ./data/reviews.places.json:/dumps/places.json:ro
+      - ./data/reviews.eating_conditions.json:/dumps/eating_conditions.json:ro
+      - ./data/reviews.reviews.json:/dumps/reviews.json:ro
     entrypoint:
       - sh
       - -c
