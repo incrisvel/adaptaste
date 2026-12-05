@@ -92,7 +92,7 @@ flowchart LR
 │           ├── features/    # funcionalidades (páginas) da aplicação
 │           └── shared/      # itens de interface compartilhados
 ├── notebooks/               # experimentos do semestre (.ipynb)
-├── docs/                    # pipeline de recomendação (Mermaid)
+├── docs/                    # pipeline e resultados de busca
 ├── docker-compose.yml
 ├── data/                    # dumps JSON importados pelo mongo-seed
 │   ├── reviews.places.json
@@ -213,3 +213,10 @@ uv run pytest
 ```
 
 Cobrem recuperação, fusão, ranking, adequação alimentar, horário de funcionamento, refeição e o corpus.
+
+Cenários de busca com parâmetros e resultados: [`docs/resultados-busca.md`](./docs/resultados-busca.md). Para regerar as tabelas com a API no ar:
+
+```bash
+cd backend
+uv run python scripts/search_scenarios.py --suite
+```
